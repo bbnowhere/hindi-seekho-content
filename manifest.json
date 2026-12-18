@@ -20,8 +20,8 @@
     },
     {
       "path": "units/01-script-intro/lessons/script-02-pronunciation-guide.json",
-      "sha256": "d26d86f0b831391f674a94fc68e585a5e2977d65b7cfa8f98a951e953fc3968a",
-      "bytes": 3005
+      "sha256": "f5b5403a980a041b47c8f37e29d2b0d85c784af25c807ad6fd0422b12266332a",
+      "bytes": 3002
     },
     {
       "path": "units/01-script-intro/unit.json",
@@ -94,6 +94,11 @@
       "bytes": 17137
     },
     {
+      "path": "images/mouth.png",
+      "sha256": "a1547843cdfe1bf8e65dfde78795bc815248ecfc2cb102eef60e283322a223ff",
+      "bytes": 23310
+    },
+    {
       "path": "images/one.png",
       "sha256": "557f58e6ab2303d2f535a6cce6faddb5e8a1ba6e39ca1139de25550f29d7991a",
       "bytes": 24930
@@ -117,11 +122,6 @@
       "path": "images/sage.png",
       "sha256": "b68ddeba74e8fe0b69c646946341844ac6d6c9922df6fab1d897971e457f3770",
       "bytes": 30107
-    },
-    {
-      "path": "images/speaking.png",
-      "sha256": "8a57cba12805b3297a0d653361f2f673e844810071cacea453a779be0c38cec3",
-      "bytes": 28373
     },
     {
       "path": "images/sugarcane.png",
