@@ -1,0 +1,19 @@
+{
+  "name": "hindi-seekho-content",
+  "version": "1.0.0",
+  "description": "Lessons for the Hindi Seekho app (JSON + images). No app code here.",
+  "scripts": {
+    "build-manifest": "tsx scripts/build-manifest.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "check": "tsx scripts/build-manifest.ts && tsx scripts/validate-content.ts",
+    "release": "tsx scripts/release.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}

@@ -1,0 +1,155 @@
+{
+  "id": "vowels-04-e-ai",
+  "title": "ए and ऐ",
+  "titleHindi": "ए ऐ",
+  "estimatedMinutes": 4,
+  "items": [
+    {
+      "id": "letter-e",
+      "kind": "letter",
+      "hindi": "ए",
+      "roman": "e",
+      "pronunciation": "ay",
+      "pronunciationTip": "English 'ay' slides into 'ee' at the end. Hindi ए does not slide: keep it steady.",
+      "english": "vowel 'e'",
+      "soundsLike": "the 'a' in 'cake', held steady",
+      "example": {
+        "hindi": "एक",
+        "roman": "ek",
+        "english": "one"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-ai",
+      "kind": "letter",
+      "hindi": "ऐ",
+      "roman": "ai",
+      "pronunciation": "ae",
+      "pronunciationTip": "It is spelled 'ai' in English letters, but in standard Hindi it is NOT the 'i' in 'kite'. It is close to the 'a' in 'bat'.",
+      "english": "vowel 'ai'",
+      "soundsLike": "the 'a' in 'bat', said a little longer",
+      "example": {
+        "hindi": "ऐनक",
+        "roman": "ainak",
+        "english": "spectacles"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "word-ek",
+      "kind": "word",
+      "hindi": "एक",
+      "roman": "ek",
+      "pronunciation": "AYK",
+      "pronunciationTip": "A steady 'ay' sound (no slide into 'ee'), then k.",
+      "english": "one",
+      "partOfSpeech": "number",
+      "example": {
+        "hindi": "मेरे पास एक किताब है।",
+        "roman": "mere paas ek kitaab hai.",
+        "english": "I have one book."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-ainak",
+      "kind": "word",
+      "hindi": "ऐनक",
+      "roman": "ainak",
+      "pronunciation": "AE-nuk",
+      "pronunciationTip": "ऐ is like the 'a' in 'bat'. No 'a' sound after the final क.",
+      "english": "spectacles, glasses",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "दादी ऐनक पहनती हैं।",
+        "roman": "daadee ainak pahantee hain.",
+        "english": "Grandma wears glasses."
+      },
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-e-steady",
+      "title": "ए is steady",
+      "body": "English 'say' slides from 'ay' into 'ee'. Hindi ए stays on one sound from start to finish."
+    },
+    {
+      "id": "note-ai-not-eye",
+      "title": "ऐ is not 'eye'",
+      "body": "ऐ is written 'ai' in English letters, but in standard Hindi it sounds close to the 'a' in 'bat'. ऐनक is 'AE-nuk', not 'EYE-nuk'.",
+      "hindi": "ऐनक",
+      "roman": "ainak",
+      "pronunciation": "AE-nuk",
+      "english": "spectacles"
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-4-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-e",
+        "letter-ai"
+      ]
+    },
+    {
+      "id": "vowels-4-learn-words",
+      "type": "learn",
+      "title": "Words that start with them",
+      "itemIds": [
+        "word-ek",
+        "word-ainak"
+      ]
+    },
+    {
+      "id": "vowels-4-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-e",
+        "letter-ai"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "letter-a",
+        "letter-aa",
+        "letter-i",
+        "letter-ee",
+        "letter-u",
+        "letter-oo"
+      ]
+    },
+    {
+      "id": "vowels-4-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-ek",
+        "word-ainak"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "word-anaar",
+        "word-aam",
+        "word-imlee",
+        "word-eekh",
+        "word-ulloo",
+        "word-oon"
+      ]
+    }
+  ]
+}

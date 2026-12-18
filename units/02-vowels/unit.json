@@ -1,0 +1,38 @@
+{
+  "id": "unit-02-vowels",
+  "order": 2,
+  "title": "Vowels",
+  "titleHindi": "स्वर",
+  "description": "The 11 Hindi vowels, plus अं and अः, each with a word to remember it by.",
+  "free": true,
+  "lessons": [
+    {
+      "id": "vowels-01-a-aa",
+      "path": "units/02-vowels/lessons/vowels-01-a-aa.json"
+    },
+    {
+      "id": "vowels-02-i-ee",
+      "path": "units/02-vowels/lessons/vowels-02-i-ee.json"
+    },
+    {
+      "id": "vowels-03-u-oo",
+      "path": "units/02-vowels/lessons/vowels-03-u-oo.json"
+    },
+    {
+      "id": "vowels-04-e-ai",
+      "path": "units/02-vowels/lessons/vowels-04-e-ai.json"
+    },
+    {
+      "id": "vowels-05-o-au",
+      "path": "units/02-vowels/lessons/vowels-05-o-au.json"
+    },
+    {
+      "id": "vowels-06-ri-an-ah",
+      "path": "units/02-vowels/lessons/vowels-06-ri-an-ah.json"
+    },
+    {
+      "id": "vowels-07-review",
+      "path": "units/02-vowels/lessons/vowels-07-review.json"
+    }
+  ]
+}

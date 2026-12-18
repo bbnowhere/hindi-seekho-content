@@ -1,0 +1,168 @@
+{
+  "id": "vowels-05-o-au",
+  "title": "ओ and औ",
+  "titleHindi": "ओ औ",
+  "estimatedMinutes": 4,
+  "items": [
+    {
+      "id": "letter-o",
+      "kind": "letter",
+      "hindi": "ओ",
+      "roman": "o",
+      "pronunciation": "oh",
+      "pronunciationTip": "Round your lips and keep the sound steady. Don't slide into a 'w' at the end the way English 'go' does.",
+      "english": "vowel 'o'",
+      "soundsLike": "the 'o' in 'go', held steady",
+      "example": {
+        "hindi": "ओखली",
+        "roman": "okhlee",
+        "english": "mortar (for pounding spices)"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-au",
+      "kind": "letter",
+      "hindi": "औ",
+      "roman": "au",
+      "pronunciation": "aw",
+      "pronunciationTip": "It is spelled 'au' in English letters, but in standard Hindi it sounds like the 'aw' in 'saw', not the 'ow' in 'cow'.",
+      "english": "vowel 'au'",
+      "soundsLike": "the 'aw' in 'saw'",
+      "example": {
+        "hindi": "औरत",
+        "roman": "aurat",
+        "english": "woman"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "word-okhlee",
+      "kind": "word",
+      "hindi": "ओखली",
+      "roman": "okhlee",
+      "pronunciation": "OKH-lee",
+      "pronunciationTip": "A steady 'o', then ख (k with a puff of air), then a long 'ee'.",
+      "english": "mortar (for pounding spices)",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "ओखली में मसाला कूटते हैं।",
+        "roman": "okhlee mein masaalaa kooTte hain.",
+        "english": "Spices are pounded in a mortar."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-aurat",
+      "kind": "word",
+      "hindi": "औरत",
+      "roman": "aurat",
+      "pronunciation": "AW-rut",
+      "pronunciationTip": "औ like the 'aw' in 'saw'. The final त is a soft t, with your tongue on the back of your teeth.",
+      "english": "woman",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "औरत बाज़ार जा रही है।",
+        "roman": "aurat baazaar jaa rahee hai.",
+        "english": "The woman is going to the market."
+      },
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-o-steady",
+      "title": "ओ is steady",
+      "body": "English 'go' ends with a little 'w'. Hindi ओ doesn't: round your lips and hold one sound."
+    },
+    {
+      "id": "note-au-saw",
+      "title": "औ sounds like 'aw'",
+      "body": "औ is written 'au', but in standard Hindi it sounds like the 'aw' in 'saw'. औरत is 'AW-rut'.",
+      "hindi": "औरत",
+      "roman": "aurat",
+      "pronunciation": "AW-rut",
+      "english": "woman"
+    },
+    {
+      "id": "note-kh-preview",
+      "title": "A puff of air: ख",
+      "body": "ओखली has ख (kh). Say k with a strong puff of air, as if blowing out a match. Hold a paper in front of your mouth: it should move.",
+      "hindi": "ओखली",
+      "roman": "okhlee",
+      "pronunciation": "OKH-lee",
+      "english": "mortar"
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-5-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-o",
+        "letter-au"
+      ]
+    },
+    {
+      "id": "vowels-5-learn-words",
+      "type": "learn",
+      "title": "Words that start with them",
+      "itemIds": [
+        "word-okhlee",
+        "word-aurat"
+      ]
+    },
+    {
+      "id": "vowels-5-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-o",
+        "letter-au"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "letter-a",
+        "letter-aa",
+        "letter-i",
+        "letter-ee",
+        "letter-u",
+        "letter-oo",
+        "letter-e",
+        "letter-ai"
+      ]
+    },
+    {
+      "id": "vowels-5-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-okhlee",
+        "word-aurat"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "word-anaar",
+        "word-aam",
+        "word-imlee",
+        "word-eekh",
+        "word-ulloo",
+        "word-oon",
+        "word-ek",
+        "word-ainak"
+      ]
+    }
+  ]
+}

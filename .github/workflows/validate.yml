@@ -1,0 +1,32 @@
+# Runs the content checks on every push, pull request and release tag.
+# A red ❌ here means: don't publish, fix the errors listed in the log.
+name: Validate content
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Validate lessons, images and manifest checksums
+        run: npm run validate
+      - name: Tag must match manifest
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          expected="v$(node -p "const m=require('./manifest.json'); m.schemaVersion+'.'+m.contentVersion+'.0'")"
+          if [ "$GITHUB_REF_NAME" != "$expected" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match manifest.json (expected $expected)."
+            echo "Use 'npm run release' to publish, it creates the right tag for you."
+            exit 1
+          fi

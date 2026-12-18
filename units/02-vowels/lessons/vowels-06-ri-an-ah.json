@@ -1,0 +1,214 @@
+{
+  "id": "vowels-06-ri-an-ah",
+  "title": "ऋ, अं and अः",
+  "titleHindi": "ऋ अं अः",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-ri",
+      "kind": "letter",
+      "hindi": "ऋ",
+      "roman": "ri",
+      "pronunciation": "ri",
+      "pronunciationTip": "In Hindi it is said 'ri', with a light tap of the tongue for the r. It is mostly found in words that come from Sanskrit.",
+      "english": "vowel 'ri'",
+      "soundsLike": "the 'ri' in 'rich'",
+      "example": {
+        "hindi": "ऋषि",
+        "roman": "rishi",
+        "english": "sage"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-an",
+      "kind": "letter",
+      "hindi": "अं",
+      "roman": "an",
+      "pronunciation": "un(g)",
+      "pronunciationTip": "The dot on top (ं) is called अनुस्वार (anusvaar). It adds an n- or m-like nasal sound that blends into the next letter.",
+      "english": "'a' with a nasal sound (anusvaar)",
+      "soundsLike": "the 'un' in 'hung', with air through your nose",
+      "example": {
+        "hindi": "अंगूर",
+        "roman": "angoor",
+        "english": "grapes"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-ah",
+      "kind": "letter",
+      "hindi": "अः",
+      "roman": "ah",
+      "pronunciation": "uh-h",
+      "pronunciationTip": "The two dots (ः) are called विसर्ग (visarg). They add a short, soft breath of air after the vowel. You will mostly see it in words from Sanskrit.",
+      "english": "'a' with a breath (visarg)",
+      "soundsLike": "'uh' followed by a soft breath, like a small sigh",
+      "example": {
+        "hindi": "दुःख",
+        "roman": "duhkh",
+        "english": "sorrow"
+      },
+      "strokes": [],
+      "needsReview": true
+    },
+    {
+      "id": "word-rishi",
+      "kind": "word",
+      "hindi": "ऋषि",
+      "roman": "rishi",
+      "pronunciation": "RI-shi",
+      "pronunciationTip": "Both vowels are short. ऋ is said 'ri'.",
+      "english": "sage (wise man)",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "ऋषि जंगल में रहते थे।",
+        "roman": "rishi jangal mein rahte the.",
+        "english": "The sage lived in the forest."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-angoor",
+      "kind": "word",
+      "hindi": "अंगूर",
+      "roman": "angoor",
+      "pronunciation": "un-GOOR",
+      "pronunciationTip": "The dot (ं) makes the 'a' nasal: 'un', blending into the g. Then a long 'oo'.",
+      "english": "grapes",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "अंगूर हरे हैं।",
+        "roman": "angoor hare hain.",
+        "english": "The grapes are green."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-duhkh",
+      "kind": "word",
+      "hindi": "दुःख",
+      "roman": "duhkh",
+      "pronunciation": "DUKH",
+      "pronunciationTip": "The ः adds only a very light breath; many people simply say 'dukh'. ख is k with a puff of air.",
+      "english": "sorrow, sadness",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "मुझे दुःख है।",
+        "roman": "mujhe duhkh hai.",
+        "english": "I am sad."
+      },
+      "needsReview": true
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-ri",
+      "title": "ऋ is said \"ri\"",
+      "body": "ऋ counts as a vowel, but in Hindi it is said 'ri' with a light tap of the tongue. It mostly appears in words from Sanskrit, like ऋषि."
+    },
+    {
+      "id": "note-anusvar",
+      "title": "The dot on top: अनुस्वार",
+      "body": "The dot (ं) adds a nasal sound, with air going through your nose. Its exact sound depends on the next letter: in अंगूर it sounds like 'ng'.",
+      "hindi": "अंगूर",
+      "roman": "angoor",
+      "pronunciation": "un-GOOR",
+      "english": "grapes"
+    },
+    {
+      "id": "note-visarg",
+      "title": "Two dots: विसर्ग",
+      "body": "The two dots (ः) add a short, soft breath, like a small sigh. In everyday speech it is very light: दुःख is often said simply 'dukh'.",
+      "hindi": "दुःख",
+      "roman": "duhkh",
+      "pronunciation": "DUKH",
+      "english": "sorrow"
+    },
+    {
+      "id": "note-not-really-vowels",
+      "title": "Are अं and अः vowels?",
+      "body": "Strictly speaking, अं and अः are not vowels: they are अ with a nasal sound or a breath added. School books list them with the vowels, so we learn them here."
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-6-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-ri",
+        "letter-an",
+        "letter-ah"
+      ]
+    },
+    {
+      "id": "vowels-6-learn-words",
+      "type": "learn",
+      "title": "Words that start with them",
+      "itemIds": [
+        "word-rishi",
+        "word-angoor",
+        "word-duhkh"
+      ]
+    },
+    {
+      "id": "vowels-6-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-ri",
+        "letter-an",
+        "letter-ah"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 6,
+      "distractorIds": [
+        "letter-a",
+        "letter-aa",
+        "letter-i",
+        "letter-ee",
+        "letter-u",
+        "letter-oo",
+        "letter-e",
+        "letter-ai",
+        "letter-o",
+        "letter-au"
+      ]
+    },
+    {
+      "id": "vowels-6-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-rishi",
+        "word-angoor",
+        "word-duhkh"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 6,
+      "distractorIds": [
+        "word-anaar",
+        "word-aam",
+        "word-imlee",
+        "word-eekh",
+        "word-ulloo",
+        "word-oon",
+        "word-ek",
+        "word-ainak",
+        "word-okhlee",
+        "word-aurat"
+      ]
+    }
+  ]
+}

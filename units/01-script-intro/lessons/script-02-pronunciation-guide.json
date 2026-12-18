@@ -1,0 +1,64 @@
+{
+  "id": "script-02-pronunciation-guide",
+  "title": "How to read the sound guide",
+  "description": "The three lines under every Hindi word, and what they mean.",
+  "estimatedMinutes": 4,
+  "items": [],
+  "pronunciationNotes": [],
+  "activities": [
+    {
+      "id": "script-02-info",
+      "type": "info",
+      "title": "The sound guide",
+      "cards": [
+        {
+          "id": "card-three-lines",
+          "title": "Three lines for every word",
+          "body": "1. Hindi script: कमल\n2. Romanisation: how it is spelled in English letters: kamal\n3. Sound-it-out: how to say it, using English sounds: KUH-mul\n\nThe English meaning comes after.",
+          "hindi": "कमल",
+          "roman": "kamal",
+          "pronunciation": "KUH-mul",
+          "english": "lotus"
+        },
+        {
+          "id": "card-capitals-stress",
+          "title": "Capitals show the strong part",
+          "body": "In the sound-it-out line, the part in CAPITALS is said a little more strongly.\n\nKUH-mul: say KUH a bit stronger than mul. Hindi stress is gentle, so don't overdo it."
+        },
+        {
+          "id": "card-long-vowels",
+          "title": "Doubled letters mean a long vowel",
+          "body": "In the romanisation, aa, ee and oo are long vowels. Hold them for longer.\n\naam (आम, mango) has a long 'aa', like the 'a' in 'father'.",
+          "hindi": "आम",
+          "roman": "aam",
+          "pronunciation": "AAM",
+          "english": "mango"
+        },
+        {
+          "id": "card-h-puff",
+          "title": "An 'h' after a letter means a puff of air",
+          "body": "kh, gh, ch, jh, th, dh, ph, bh: the 'h' means you say the sound with a strong puff of air.\n\nCareful: 'th' is never the 'th' in 'think', and 'ph' is not the 'f' in 'phone'. th is just t with a puff of air.\n\nYou will practise these in the consonants unit."
+        },
+        {
+          "id": "card-capital-t-d",
+          "title": "Capital T and D: curl your tongue",
+          "body": "Small t and d: the tip of your tongue touches the back of your top teeth.\n\nCapital T, Th, D, Dh and N: curl the tip of your tongue back and touch the roof of your mouth.\n\nEnglish has neither sound exactly, so this matters. You will practise it with the consonants."
+        },
+        {
+          "id": "card-silent-a",
+          "title": "The silent ending 'a'",
+          "body": "Every consonant carries a hidden short 'a' sound. At the end of a word it is usually not said.\n\nकमल is 'kamal', not 'kamala'. The romanisation always shows you whether the 'a' is said.",
+          "hindi": "कमल",
+          "roman": "kamal",
+          "pronunciation": "KUH-mul",
+          "english": "lotus"
+        },
+        {
+          "id": "card-hide-helpers",
+          "title": "Hide the helpers later",
+          "body": "When you feel confident, you can turn off the romanisation in Settings and read Hindi script only."
+        }
+      ]
+    }
+  ]
+}

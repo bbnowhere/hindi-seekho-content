@@ -1,0 +1,68 @@
+{
+  "id": "vowels-07-review",
+  "title": "Vowels quiz",
+  "titleHindi": "स्वर: दोहराना",
+  "description": "All the vowels and words from this unit, mixed together.",
+  "estimatedMinutes": 5,
+  "items": [],
+  "pronunciationNotes": [
+    {
+      "id": "note-review-pairs",
+      "title": "Short and long pairs",
+      "body": "अ / आ, इ / ई, उ / ऊ: the second of each pair is long. Hold it for about twice as long."
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-7-quiz-letters",
+      "type": "readPick",
+      "title": "Quiz: all vowels",
+      "itemIds": [
+        "letter-a",
+        "letter-aa",
+        "letter-i",
+        "letter-ee",
+        "letter-u",
+        "letter-oo",
+        "letter-ri",
+        "letter-e",
+        "letter-ai",
+        "letter-o",
+        "letter-au",
+        "letter-an",
+        "letter-ah"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 10
+    },
+    {
+      "id": "vowels-7-quiz-words",
+      "type": "readPick",
+      "title": "Quiz: words",
+      "itemIds": [
+        "word-anaar",
+        "word-aam",
+        "word-imlee",
+        "word-eekh",
+        "word-ulloo",
+        "word-oon",
+        "word-rishi",
+        "word-ek",
+        "word-ainak",
+        "word-okhlee",
+        "word-aurat",
+        "word-angoor",
+        "word-duhkh"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 8
+    }
+  ]
+}

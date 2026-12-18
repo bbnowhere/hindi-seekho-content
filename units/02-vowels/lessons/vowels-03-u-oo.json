@@ -1,0 +1,151 @@
+{
+  "id": "vowels-03-u-oo",
+  "title": "उ and ऊ",
+  "titleHindi": "उ ऊ",
+  "estimatedMinutes": 4,
+  "items": [
+    {
+      "id": "letter-u",
+      "kind": "letter",
+      "hindi": "उ",
+      "roman": "u",
+      "pronunciation": "u",
+      "pronunciationTip": "Round your lips a little and keep it short.",
+      "english": "short vowel 'u'",
+      "soundsLike": "the 'u' in 'put'",
+      "example": {
+        "hindi": "उल्लू",
+        "roman": "ulloo",
+        "english": "owl"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-oo",
+      "kind": "letter",
+      "hindi": "ऊ",
+      "roman": "oo",
+      "pronunciation": "oo",
+      "pronunciationTip": "Round your lips more and hold it longer than उ.",
+      "english": "long vowel 'oo'",
+      "soundsLike": "the 'oo' in 'food'",
+      "example": {
+        "hindi": "ऊन",
+        "roman": "oon",
+        "english": "wool"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "word-ulloo",
+      "kind": "word",
+      "hindi": "उल्लू",
+      "roman": "ulloo",
+      "pronunciation": "ULL-loo",
+      "pronunciationTip": "Short 'u' as in 'put'. The double l (ल्ल) is held a little longer, then a long 'oo'.",
+      "english": "owl",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "उल्लू रात में जागता है।",
+        "roman": "ulloo raat mein jaagtaa hai.",
+        "english": "The owl stays awake at night."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-oon",
+      "kind": "word",
+      "hindi": "ऊन",
+      "roman": "oon",
+      "pronunciation": "OON",
+      "pronunciationTip": "A long 'oo' as in 'food', then n.",
+      "english": "wool",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "ऊन गरम होती है।",
+        "roman": "oon garam hotee hai.",
+        "english": "Wool is warm."
+      },
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-u-oo",
+      "title": "Short उ vs long ऊ",
+      "body": "उ (u) is short, like the 'u' in 'put'. ऊ (oo) is long, like the 'oo' in 'food'.\n\nThe long vowel is held about twice as long. In Hindi this changes meaning, so take your time with it."
+    },
+    {
+      "id": "note-double-l",
+      "title": "Double letters are held",
+      "body": "In उल्लू the l is doubled (ल्ल). Hold the l for a moment before 'oo': ul-loo.",
+      "hindi": "उल्लू",
+      "roman": "ulloo",
+      "pronunciation": "ULL-loo",
+      "english": "owl"
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-3-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-u",
+        "letter-oo"
+      ]
+    },
+    {
+      "id": "vowels-3-learn-words",
+      "type": "learn",
+      "title": "Words that start with them",
+      "itemIds": [
+        "word-ulloo",
+        "word-oon"
+      ]
+    },
+    {
+      "id": "vowels-3-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-u",
+        "letter-oo"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "letter-a",
+        "letter-aa",
+        "letter-i",
+        "letter-ee"
+      ]
+    },
+    {
+      "id": "vowels-3-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-ulloo",
+        "word-oon"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 4,
+      "distractorIds": [
+        "word-anaar",
+        "word-aam",
+        "word-imlee",
+        "word-eekh"
+      ]
+    }
+  ]
+}

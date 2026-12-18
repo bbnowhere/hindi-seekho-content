@@ -1,0 +1,141 @@
+{
+  "id": "vowels-01-a-aa",
+  "title": "अ and आ",
+  "titleHindi": "अ आ",
+  "estimatedMinutes": 4,
+  "items": [
+    {
+      "id": "letter-a",
+      "kind": "letter",
+      "hindi": "अ",
+      "roman": "a",
+      "pronunciation": "uh",
+      "pronunciationTip": "Short and relaxed. This hidden sound is inside every consonant: क is 'kuh'.",
+      "english": "short vowel 'a'",
+      "soundsLike": "the 'u' in 'cup'",
+      "example": {
+        "hindi": "अनार",
+        "roman": "anaar",
+        "english": "pomegranate"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "letter-aa",
+      "kind": "letter",
+      "hindi": "आ",
+      "roman": "aa",
+      "pronunciation": "aa",
+      "pronunciationTip": "Open your mouth wide and hold the sound about twice as long as अ.",
+      "english": "long vowel 'aa'",
+      "soundsLike": "the 'a' in 'father'",
+      "example": {
+        "hindi": "आम",
+        "roman": "aam",
+        "english": "mango"
+      },
+      "strokes": [],
+      "needsReview": false
+    },
+    {
+      "id": "word-anaar",
+      "kind": "word",
+      "hindi": "अनार",
+      "roman": "anaar",
+      "pronunciation": "uh-NAAR",
+      "pronunciationTip": "Short 'a' (uh) first, then a long 'aa'. No 'a' sound after the final र.",
+      "english": "pomegranate",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "अनार लाल है।",
+        "roman": "anaar laal hai.",
+        "english": "The pomegranate is red."
+      },
+      "needsReview": false
+    },
+    {
+      "id": "word-aam",
+      "kind": "word",
+      "hindi": "आम",
+      "roman": "aam",
+      "pronunciation": "AAM",
+      "pronunciationTip": "One long 'aa', like the 'a' in 'father'.",
+      "english": "mango",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "आम मीठा है।",
+        "roman": "aam meeThaa hai.",
+        "english": "The mango is sweet."
+      },
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-a-aa",
+      "title": "Short अ vs long आ",
+      "body": "अ (a) is short, like the 'u' in 'cup'. आ (aa) is long, like the 'a' in 'father'.\n\nThe long vowel is held about twice as long. In Hindi this changes meaning, so take your time with it."
+    },
+    {
+      "id": "note-silent-a-anaar",
+      "title": "No 'a' at the end",
+      "body": "अनार ends with र, but you don't add an 'a' after it: 'anaar', not 'anaara'.",
+      "hindi": "अनार",
+      "roman": "anaar",
+      "pronunciation": "uh-NAAR",
+      "english": "pomegranate"
+    }
+  ],
+  "activities": [
+    {
+      "id": "vowels-1-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-a",
+        "letter-aa"
+      ]
+    },
+    {
+      "id": "vowels-1-learn-words",
+      "type": "learn",
+      "title": "Words that start with them",
+      "itemIds": [
+        "word-anaar",
+        "word-aam"
+      ]
+    },
+    {
+      "id": "vowels-1-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-a",
+        "letter-aa"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 4,
+      "distractorIds": []
+    },
+    {
+      "id": "vowels-1-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-anaar",
+        "word-aam"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 4,
+      "distractorIds": []
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "script-01-devanagari",
+  "title": "What is Devanagari?",
+  "titleHindi": "देवनागरी लिपि",
+  "description": "The script Hindi is written in, and how it works.",
+  "estimatedMinutes": 3,
+  "items": [
+    {
+      "id": "word-kamal",
+      "kind": "word",
+      "hindi": "कमल",
+      "roman": "kamal",
+      "pronunciation": "KUH-mul",
+      "pronunciationTip": "Both 'a's are short, like the 'u' in 'cup'. The last letter ल has no 'a' after it, so it is 'kamal', not 'kamala'.",
+      "english": "lotus",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "यह कमल है।",
+        "roman": "yah kamal hai.",
+        "english": "This is a lotus."
+      },
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-silent-a-intro",
+      "title": "The silent ending 'a'",
+      "body": "Every consonant carries a hidden short 'a' sound (like the 'u' in 'cup'). At the end of a word this sound is usually dropped.\n\nSo कमल is said 'kamal', not 'kamala'.",
+      "hindi": "कमल",
+      "roman": "kamal",
+      "pronunciation": "KUH-mul",
+      "english": "lotus"
+    }
+  ],
+  "activities": [
+    {
+      "id": "script-01-info",
+      "type": "info",
+      "title": "Meet the script",
+      "cards": [
+        {
+          "id": "card-devanagari",
+          "title": "Hindi is written in Devanagari",
+          "body": "Devanagari (देवनागरी) is the script used for Hindi. Marathi, Nepali and Sanskrit use it too.\n\nIt is a very regular script: letters are mostly said the way they are written. Once you know the letters, you can sound out almost any Hindi word.",
+          "hindi": "हिंदी",
+          "roman": "hindee",
+          "pronunciation": "HIN-dee",
+          "english": "Hindi"
+        },
+        {
+          "id": "card-left-to-right",
+          "title": "Left to right, no capitals",
+          "body": "Like English, Hindi is written and read from left to right.\n\nThere are no capital letters and no small letters: each letter has just one shape."
+        },
+        {
+          "id": "card-shirorekha",
+          "title": "The top line: शिरोरेखा",
+          "body": "Most letters hang from a line across the top, called शिरोरेखा (shirorekhaa, 'head line').\n\nWhen letters make a word, their top lines join, so the whole word sits under one line. Look at the line over कमल.",
+          "hindi": "कमल",
+          "roman": "kamal",
+          "pronunciation": "KUH-mul",
+          "english": "lotus"
+        },
+        {
+          "id": "card-vowels-consonants",
+          "title": "Vowels, consonants and matras",
+          "body": "Hindi letters are vowels, called स्वर (svar), and consonants, called व्यंजन (vyanjan).\n\nWhen a vowel comes after a consonant, it is written as a small sign attached to the consonant, called a मात्रा (maatraa).\n\nYou will learn the vowels first, then the consonants, then the matras."
+        }
+      ]
+    },
+    {
+      "id": "script-01-learn",
+      "type": "learn",
+      "title": "Your first word",
+      "itemIds": [
+        "word-kamal"
+      ]
+    }
+  ]
+}

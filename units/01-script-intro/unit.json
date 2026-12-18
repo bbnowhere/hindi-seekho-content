@@ -1,0 +1,18 @@
+{
+  "id": "unit-01-script-intro",
+  "order": 1,
+  "title": "Meet the script",
+  "titleHindi": "लिपि से परिचय",
+  "description": "What Devanagari is, how it is written, and how to read the sound guide.",
+  "free": true,
+  "lessons": [
+    {
+      "id": "script-01-devanagari",
+      "path": "units/01-script-intro/lessons/script-01-devanagari.json"
+    },
+    {
+      "id": "script-02-pronunciation-guide",
+      "path": "units/01-script-intro/lessons/script-02-pronunciation-guide.json"
+    }
+  ]
+}
