@@ -30,33 +30,33 @@
     },
     {
       "path": "units/02-vowels/lessons/vowels-01-a-aa.json",
-      "sha256": "6d32f195010f2b499b0db3b3c93c8899667d4a8bb5d9d7c7d2239b6c0b7b044a",
-      "bytes": 3693
+      "sha256": "360078b34a00e3a975c9c6e026155152bd78f9b4a9344323f988ca3c3ac849a2",
+      "bytes": 3666
     },
     {
       "path": "units/02-vowels/lessons/vowels-02-i-ee.json",
-      "sha256": "46e28672aacdb8acdba44e335a170999d5a23ae767dd4f08e098a2210c3b8fb5",
-      "bytes": 3793
+      "sha256": "33a158df5784ac7db449b55e9160290b1728d2464592f0b738f46fd1f3ecb481",
+      "bytes": 3766
     },
     {
       "path": "units/02-vowels/lessons/vowels-03-u-oo.json",
-      "sha256": "0b57135dc552cc9e1c20c51f5b874a6a60f1b4b21fa23d72353dbb580c131cfc",
-      "bytes": 3873
+      "sha256": "8a9950be3d411714da259456bd6dc77c06562626d7a176039bac9154f4033eca",
+      "bytes": 3846
     },
     {
       "path": "units/02-vowels/lessons/vowels-04-e-ai.json",
-      "sha256": "f37a8dd6f9d81cffd7511004f45eae00bc6df634fbd3a0af20e6c3015c9b739a",
-      "bytes": 4018
+      "sha256": "f062a49507fbdc7029ff7ab5e9f8be81d32ac8158baa779991ed59e49a9975d0",
+      "bytes": 3991
     },
     {
       "path": "units/02-vowels/lessons/vowels-05-o-au.json",
-      "sha256": "9d2843d2ffc80fbcde515b9faa9271d625893c4619abfb525b13ce61af56f6cf",
-      "bytes": 4581
+      "sha256": "38202cfe2bd55c6251613015c1e31a6f5285edc1a71933d3c8107f935a828522",
+      "bytes": 4554
     },
     {
       "path": "units/02-vowels/lessons/vowels-06-ri-an-ah.json",
-      "sha256": "c1e98a8b5c340c766277d2dc73fab170ce95f02735950fbb7d90693b46415840",
-      "bytes": 6298
+      "sha256": "e8ab3f22b434ca88cafb3aff1b6431328b82f743c294e65573dadde2890da2e1",
+      "bytes": 6261
     },
     {
       "path": "units/02-vowels/lessons/vowels-07-review.json",
