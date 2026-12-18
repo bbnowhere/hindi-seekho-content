@@ -3,6 +3,7 @@
   "order": 1,
   "title": "Meet the script",
   "titleHindi": "लिपि से परिचय",
+  "image": "images/writing.png",
   "description": "What Devanagari is, how it is written, and how to read the sound guide.",
   "free": true,
   "lessons": [

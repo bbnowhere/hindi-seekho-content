@@ -1,6 +1,7 @@
 {
   "id": "vowels-03-u-oo",
   "title": "उ and ऊ",
+  "symbol": "उ ऊ",
   "estimatedMinutes": 4,
   "items": [
     {
@@ -17,6 +18,7 @@
         "roman": "ulloo",
         "english": "owl"
       },
+      "image": "images/owl.png",
       "strokes": [],
       "needsReview": false
     },
@@ -34,6 +36,7 @@
         "roman": "oon",
         "english": "wool"
       },
+      "image": "images/yarn.png",
       "strokes": [],
       "needsReview": false
     },
@@ -51,6 +54,7 @@
         "roman": "ulloo raat mein jaagtaa hai.",
         "english": "The owl stays awake at night."
       },
+      "image": "images/owl.png",
       "needsReview": false
     },
     {
@@ -67,6 +71,7 @@
         "roman": "oon garam hotee hai.",
         "english": "Wool is warm."
       },
+      "image": "images/yarn.png",
       "needsReview": false
     }
   ],

@@ -118,8 +118,19 @@ Every item shows three lines plus the meaning:
 4. Run `npm run check`. Fix anything it reports.
 5. Commit and release (see "The short version").
 
-**Optional fields:** `pronunciationTip`, `partOfSpeech`, `example`, `image` (e.g. `"images/aadmee.png"`; put the file in `images/`), `audio` (reserved for later, leave it out).
+**Optional fields:** `pronunciationTip`, `partOfSpeech`, `example`, `image` (see "Pictures" below), `audio` (reserved for later, leave it out).
 **Letters** also need `soundsLike` (e.g. `"the 'a' in 'father'"`) and `strokes` (tracing data, added in Phase 2; use `[]` for now).
+
+## Pictures
+
+- Put the file in `images/` and reference it as `"image": "images/mango.png"` on an item, card, lesson or unit.
+- Use **PNG, 256 × 256, transparent background**, ideally under 40 KB. The app shows them on light and dark backgrounds.
+- Only use pictures you are allowed to use in a paid app, and note the source in `IMAGE_CREDITS.md`.
+  The current pictures are Microsoft Fluent Emoji (MIT licence), "Color" style. Their set has thousands more:
+  https://github.com/microsoft/fluentui-emoji/tree/main/assets
+- Letters show the picture of their example word (अ → अनार shows a pomegranate).
+
+**Tiles:** units and lessons can have a `"symbol"` (short Hindi such as `"अ आ"`, at most 8 characters) and/or an `"image"`. These appear on the coloured tiles on the home screen and the unit map.
 
 ## Add a new lesson
 

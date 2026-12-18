@@ -1,6 +1,7 @@
 {
   "id": "vowels-06-ri-an-ah",
   "title": "ऋ, अं and अः",
+  "symbol": "ऋ अं",
   "estimatedMinutes": 5,
   "items": [
     {
@@ -17,6 +18,7 @@
         "roman": "rishi",
         "english": "sage"
       },
+      "image": "images/sage.png",
       "strokes": [],
       "needsReview": false
     },
@@ -34,6 +36,7 @@
         "roman": "angoor",
         "english": "grapes"
       },
+      "image": "images/grapes.png",
       "strokes": [],
       "needsReview": false
     },
@@ -51,6 +54,7 @@
         "roman": "duhkh",
         "english": "sorrow"
       },
+      "image": "images/sad.png",
       "strokes": [],
       "needsReview": true
     },
@@ -68,6 +72,7 @@
         "roman": "rishi jangal mein rahte the.",
         "english": "The sage lived in the forest."
       },
+      "image": "images/sage.png",
       "needsReview": false
     },
     {
@@ -84,6 +89,7 @@
         "roman": "angoor hare hain.",
         "english": "The grapes are green."
       },
+      "image": "images/grapes.png",
       "needsReview": false
     },
     {
@@ -100,6 +106,7 @@
         "roman": "mujhe duhkh hai.",
         "english": "I am sad."
       },
+      "image": "images/sad.png",
       "needsReview": true
     }
   ],

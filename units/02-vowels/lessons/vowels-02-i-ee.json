@@ -1,6 +1,7 @@
 {
   "id": "vowels-02-i-ee",
   "title": "इ and ई",
+  "symbol": "इ ई",
   "estimatedMinutes": 4,
   "items": [
     {
@@ -17,6 +18,7 @@
         "roman": "imlee",
         "english": "tamarind"
       },
+      "image": "images/tamarind.png",
       "strokes": [],
       "needsReview": false
     },
@@ -34,6 +36,7 @@
         "roman": "eekh",
         "english": "sugarcane"
       },
+      "image": "images/sugarcane.png",
       "strokes": [],
       "needsReview": false
     },
@@ -51,6 +54,7 @@
         "roman": "imlee khaTTee hai.",
         "english": "Tamarind is sour."
       },
+      "image": "images/tamarind.png",
       "needsReview": false
     },
     {
@@ -67,6 +71,7 @@
         "roman": "eekh meeThee hotee hai.",
         "english": "Sugarcane is sweet."
       },
+      "image": "images/sugarcane.png",
       "needsReview": false
     }
   ],

@@ -1,6 +1,7 @@
 {
   "id": "vowels-05-o-au",
   "title": "ओ and औ",
+  "symbol": "ओ औ",
   "estimatedMinutes": 4,
   "items": [
     {
@@ -17,6 +18,7 @@
         "roman": "okhlee",
         "english": "mortar (for pounding spices)"
       },
+      "image": "images/mortar.png",
       "strokes": [],
       "needsReview": false
     },
@@ -34,6 +36,7 @@
         "roman": "aurat",
         "english": "woman"
       },
+      "image": "images/woman.png",
       "strokes": [],
       "needsReview": false
     },
@@ -51,6 +54,7 @@
         "roman": "okhlee mein masaalaa kooTte hain.",
         "english": "Spices are pounded in a mortar."
       },
+      "image": "images/mortar.png",
       "needsReview": false
     },
     {
@@ -67,6 +71,7 @@
         "roman": "aurat baazaar jaa rahee hai.",
         "english": "The woman is going to the market."
       },
+      "image": "images/woman.png",
       "needsReview": false
     }
   ],

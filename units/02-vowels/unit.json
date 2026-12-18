@@ -3,6 +3,7 @@
   "order": 2,
   "title": "Vowels",
   "titleHindi": "स्वर",
+  "symbol": "अ",
   "description": "The 11 Hindi vowels, plus अं and अः, each with a word to remember it by.",
   "free": true,
   "lessons": [

@@ -15,58 +15,143 @@
   "files": [
     {
       "path": "units/01-script-intro/lessons/script-01-devanagari.json",
-      "sha256": "2c1bd45f8d13fb939eba54a6732b0569e4af6e0688aa9549b39e6d2a1e13c25a",
-      "bytes": 3231
+      "sha256": "67cc0c5c5d433300de0cdc2009148f06fa3e6719d93b562249022d5089b7f61b",
+      "bytes": 3336
     },
     {
       "path": "units/01-script-intro/lessons/script-02-pronunciation-guide.json",
-      "sha256": "76d08d53e3a329bcf98ee5e7e596367a341a18ef61b54ec1891eee204701ccbf",
-      "bytes": 2971
+      "sha256": "d26d86f0b831391f674a94fc68e585a5e2977d65b7cfa8f98a951e953fc3968a",
+      "bytes": 3005
     },
     {
       "path": "units/01-script-intro/unit.json",
-      "sha256": "5fd56b0803b25b4875df94c03295a996945c9eb5220bb9479a0537bf43d7db0d",
-      "bytes": 521
+      "sha256": "efeb33e0bd8ccaf20a520e56df89f20a93291c8f0884df3ac98b4a4a6b28ce32",
+      "bytes": 554
     },
     {
       "path": "units/02-vowels/lessons/vowels-01-a-aa.json",
-      "sha256": "360078b34a00e3a975c9c6e026155152bd78f9b4a9344323f988ca3c3ac849a2",
-      "bytes": 3666
+      "sha256": "1dba27058b3705b91ab0369e43e4eba60d52eca637321c55ed7ce133904789a9",
+      "bytes": 3841
     },
     {
       "path": "units/02-vowels/lessons/vowels-02-i-ee.json",
-      "sha256": "33a158df5784ac7db449b55e9160290b1728d2464592f0b738f46fd1f3ecb481",
-      "bytes": 3766
+      "sha256": "9609abebce816b9e865acfca7d27362aba6030bce945ad15a828360d95149111",
+      "bytes": 3943
     },
     {
       "path": "units/02-vowels/lessons/vowels-03-u-oo.json",
-      "sha256": "8a9950be3d411714da259456bd6dc77c06562626d7a176039bac9154f4033eca",
-      "bytes": 3846
+      "sha256": "dddf47df12907105d73d885f38615b98d3c67e111ffd03c89e2c4f425bf06196",
+      "bytes": 4003
     },
     {
       "path": "units/02-vowels/lessons/vowels-04-e-ai.json",
-      "sha256": "f062a49507fbdc7029ff7ab5e9f8be81d32ac8158baa779991ed59e49a9975d0",
-      "bytes": 3991
+      "sha256": "57dcf25b2a6d308c4dac915693fbe04fe26afb88380ff273a727e2c28a690e06",
+      "bytes": 4154
     },
     {
       "path": "units/02-vowels/lessons/vowels-05-o-au.json",
-      "sha256": "38202cfe2bd55c6251613015c1e31a6f5285edc1a71933d3c8107f935a828522",
-      "bytes": 4554
+      "sha256": "09097ba2055d33f1536bd14e31f40e99ede21c2b8ca2ede860d6262d94f374bc",
+      "bytes": 4719
     },
     {
       "path": "units/02-vowels/lessons/vowels-06-ri-an-ah.json",
-      "sha256": "e8ab3f22b434ca88cafb3aff1b6431328b82f743c294e65573dadde2890da2e1",
-      "bytes": 6261
+      "sha256": "71c0893225fe04374bc5e91cde5f547d41e4bad957fd0463344adb112344e7c5",
+      "bytes": 6493
     },
     {
       "path": "units/02-vowels/lessons/vowels-07-review.json",
-      "sha256": "f649152201fd8635ef2235e87a2f0d63f2d2fcccd3b73a269a1815c9a6dba362",
-      "bytes": 1533
+      "sha256": "398fd86873f19e0a3efc4efda140fac6f0ffdd7373054a8c9774bc8a0999aa89",
+      "bytes": 1565
     },
     {
       "path": "units/02-vowels/unit.json",
-      "sha256": "fbd14706f1c039c7d6e0bda207bc12d386a612a0ee6708e076a0a84d146b3c63",
-      "bytes": 965
+      "sha256": "9b196388cc1dc911eb43fee5a2df582804634befe9d5c35d521f561932db23d5",
+      "bytes": 984
+    },
+    {
+      "path": "images/glasses.png",
+      "sha256": "243f56fdc3e4052f489e42b6b673468772a13b64325eba8f404f9e0f9f41ef0d",
+      "bytes": 18911
+    },
+    {
+      "path": "images/grapes.png",
+      "sha256": "a9cb2c8a61f6f72210296fdf967484d9a18e3b59886e7a445ef0909fd3a63313",
+      "bytes": 38078
+    },
+    {
+      "path": "images/lotus.png",
+      "sha256": "bb1c96f75912ee77ce0d12ecf4584a8ccfbdb17243ef7da108d5f6ae27e03dba",
+      "bytes": 22146
+    },
+    {
+      "path": "images/mango.png",
+      "sha256": "903481c6f8208d65253f4fd28c70af5f0697a9765e62d97a5ac03992f2c877ab",
+      "bytes": 33837
+    },
+    {
+      "path": "images/mortar.png",
+      "sha256": "38db4c43fefd8e4deed25ba4059ee5bdfba570f3ff4ab72260fcfe9c25c3e98c",
+      "bytes": 17137
+    },
+    {
+      "path": "images/one.png",
+      "sha256": "557f58e6ab2303d2f535a6cce6faddb5e8a1ba6e39ca1139de25550f29d7991a",
+      "bytes": 24930
+    },
+    {
+      "path": "images/owl.png",
+      "sha256": "db5d99923db421623d1d3064e2497ce8946de7334766218cab47050ca7f2ffd7",
+      "bytes": 30058
+    },
+    {
+      "path": "images/pomegranate.png",
+      "sha256": "2590a823307141e0d61c1716c5bf58805201d7f36dde06b309d04309b33654fd",
+      "bytes": 24869
+    },
+    {
+      "path": "images/sad.png",
+      "sha256": "8af73632a4f16d6166f1a4c10bc3b2a9b5f8c65ef6b4819a47aeccd1e0aadcaa",
+      "bytes": 43406
+    },
+    {
+      "path": "images/sage.png",
+      "sha256": "b68ddeba74e8fe0b69c646946341844ac6d6c9922df6fab1d897971e457f3770",
+      "bytes": 30107
+    },
+    {
+      "path": "images/speaking.png",
+      "sha256": "8a57cba12805b3297a0d653361f2f673e844810071cacea453a779be0c38cec3",
+      "bytes": 28373
+    },
+    {
+      "path": "images/sugarcane.png",
+      "sha256": "5cea4f5e7a2ca5fabe7dfd6ba6bc4c8ad50338eb33ef1ba5342632eb565a7c4e",
+      "bytes": 17714
+    },
+    {
+      "path": "images/tamarind.png",
+      "sha256": "0164d10a3bfb125439582c6e35f3253c96e61379c317733dd7c081d28bf87c27",
+      "bytes": 17351
+    },
+    {
+      "path": "images/trophy.png",
+      "sha256": "dbd203309aaff53df7453b05bf0720477c71785f147d03aee96878652a08b194",
+      "bytes": 25890
+    },
+    {
+      "path": "images/woman.png",
+      "sha256": "0f256649201a8d3557fd2aa7ebb1d95a8b044e86e014b7cbf9ce20ded43c6bbd",
+      "bytes": 51962
+    },
+    {
+      "path": "images/writing.png",
+      "sha256": "c664bd990418b8996f7443d1882db647754fc9bda41c9e1e9eb7bcd6c6639140",
+      "bytes": 41764
+    },
+    {
+      "path": "images/yarn.png",
+      "sha256": "122d137857fc6710660d2ed9dbeaa8f08723e786b50ca12a8f372359235d6f32",
+      "bytes": 30983
     }
   ]
 }

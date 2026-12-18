@@ -1,6 +1,7 @@
 {
   "id": "vowels-04-e-ai",
   "title": "ए and ऐ",
+  "symbol": "ए ऐ",
   "estimatedMinutes": 4,
   "items": [
     {
@@ -17,6 +18,7 @@
         "roman": "ek",
         "english": "one"
       },
+      "image": "images/one.png",
       "strokes": [],
       "needsReview": false
     },
@@ -34,6 +36,7 @@
         "roman": "ainak",
         "english": "spectacles"
       },
+      "image": "images/glasses.png",
       "strokes": [],
       "needsReview": false
     },
@@ -51,6 +54,7 @@
         "roman": "mere paas ek kitaab hai.",
         "english": "I have one book."
       },
+      "image": "images/one.png",
       "needsReview": false
     },
     {
@@ -67,6 +71,7 @@
         "roman": "daadee ainak pahantee hain.",
         "english": "Grandma wears glasses."
       },
+      "image": "images/glasses.png",
       "needsReview": false
     }
   ],

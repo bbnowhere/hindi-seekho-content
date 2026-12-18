@@ -98,6 +98,13 @@ function checkCard(where: string, card: InfoCard) {
   checkImage(`${where} > ${card.id}`, card.image);
 }
 
+/** Units and lessons may have a tile: a short Hindi `symbol` and/or an `image`. */
+function checkTile(where: string, x: { symbol?: unknown; image?: unknown }) {
+  if (x.symbol !== undefined && (!isStr(x.symbol) || (x.symbol as string).length > 8))
+    err(where, '"symbol" must be short Hindi text (at most 8 characters), e.g. "अ आ"');
+  checkImage(where, x.image);
+}
+
 // ------------------------------------------------------------------ main
 
 const manifest = loadJson<Manifest>('manifest.json');
@@ -121,6 +128,7 @@ if (manifest) {
     if (unit.id !== ref.id) err('manifest.json', `unit id "${ref.id}" does not match ${ref.path} ("${unit.id}")`);
     requireStrings(ref.path, unit as unknown as Record<string, unknown>, ['title', 'description']);
     if (typeof unit.free !== 'boolean') err(ref.path, '"free" must be true or false');
+    checkTile(ref.path, unit);
     if (!Number.isInteger(unit.order)) err(ref.path, '"order" must be a whole number');
     else if (orders.has(unit.order)) err(ref.path, `another unit already has order ${unit.order}`);
     orders.add(unit.order);
@@ -134,6 +142,7 @@ if (manifest) {
       claimId(where, lesson.id);
       if (lesson.id !== lref.id) err(ref.path, `lesson id "${lref.id}" does not match ${lref.path} ("${lesson.id}")`);
       requireStrings(where, lesson as unknown as Record<string, unknown>, ['title']);
+      checkTile(where, lesson);
       if (typeof lesson.estimatedMinutes !== 'number') err(where, '"estimatedMinutes" must be a number');
       if (!Array.isArray(lesson.items)) err(where, '"items" must be a list (it can be empty)');
       if (!Array.isArray(lesson.pronunciationNotes)) err(where, '"pronunciationNotes" must be a list (it can be empty)');

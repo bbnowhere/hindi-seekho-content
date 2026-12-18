@@ -1,6 +1,7 @@
 {
   "id": "script-01-devanagari",
   "title": "What is Devanagari?",
+  "image": "images/lotus.png",
   "titleHindi": "देवनागरी लिपि",
   "description": "The script Hindi is written in, and how it works.",
   "estimatedMinutes": 3,
@@ -19,6 +20,7 @@
         "roman": "yah kamal hai.",
         "english": "This is a lotus."
       },
+      "image": "images/lotus.png",
       "needsReview": false
     }
   ],
@@ -60,7 +62,8 @@
           "hindi": "कमल",
           "roman": "kamal",
           "pronunciation": "KUH-mul",
-          "english": "lotus"
+          "english": "lotus",
+          "image": "images/lotus.png"
         },
         {
           "id": "card-vowels-consonants",

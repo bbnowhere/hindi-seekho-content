@@ -96,6 +96,10 @@ export type Activity =
 export interface Lesson {
   id: string;
   title: string;
+  /** Short Hindi shown on the lesson's tile, e.g. "अ आ". Use this or `image`. */
+  symbol?: string;
+  /** Picture shown on the lesson's tile, e.g. "images/lotus.png". */
+  image?: string;
   titleHindi?: string;
   description?: string;
   estimatedMinutes: number;
@@ -111,6 +115,10 @@ export interface Unit {
   order: number;
   title: string;
   titleHindi?: string;
+  /** Short Hindi shown on the unit's tile, e.g. "अ". Use this or `image`. */
+  symbol?: string;
+  /** Picture shown on the unit's tile. */
+  image?: string;
   description: string;
   /** Free units are open to everyone; others need the unlock (Phase 5). */
   free: boolean;
