@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contentVersion": 2,
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "units": [
     {
       "id": "unit-01-script-intro",
@@ -10,8 +10,13 @@
     {
       "id": "unit-02-vowels",
       "path": "units/02-vowels/unit.json"
+    },
+    {
+      "id": "unit-03-consonants",
+      "path": "units/03-consonants/unit.json"
     }
   ],
+  "guide": "guide/pronunciation.json",
   "files": [
     {
       "path": "units/01-script-intro/lessons/script-01-devanagari.json",
@@ -30,33 +35,33 @@
     },
     {
       "path": "units/02-vowels/lessons/vowels-01-a-aa.json",
-      "sha256": "1dba27058b3705b91ab0369e43e4eba60d52eca637321c55ed7ce133904789a9",
-      "bytes": 3841
+      "sha256": "df52d6be27eaaf10b0354c4e5e9a25398780f7a5bdb4877c5bfe55ee39276178",
+      "bytes": 7241
     },
     {
       "path": "units/02-vowels/lessons/vowels-02-i-ee.json",
-      "sha256": "9609abebce816b9e865acfca7d27362aba6030bce945ad15a828360d95149111",
-      "bytes": 3943
+      "sha256": "fc8bcb558285fc91023161e41bfc070534578957547964e36b94e82312717da3",
+      "bytes": 7201
     },
     {
       "path": "units/02-vowels/lessons/vowels-03-u-oo.json",
-      "sha256": "dddf47df12907105d73d885f38615b98d3c67e111ffd03c89e2c4f425bf06196",
-      "bytes": 4003
+      "sha256": "efab85fe1b3fcbdead5bbf104fb4005c1e8ebd655f6233b52da6637c3627fdfd",
+      "bytes": 6558
     },
     {
       "path": "units/02-vowels/lessons/vowels-04-e-ai.json",
-      "sha256": "57dcf25b2a6d308c4dac915693fbe04fe26afb88380ff273a727e2c28a690e06",
-      "bytes": 4154
+      "sha256": "2afdc50cb18b6522a8ff5af79f6ae20c49afcea6c7a8364a8354f1eaf02f9b67",
+      "bytes": 6630
     },
     {
       "path": "units/02-vowels/lessons/vowels-05-o-au.json",
-      "sha256": "09097ba2055d33f1536bd14e31f40e99ede21c2b8ca2ede860d6262d94f374bc",
-      "bytes": 4719
+      "sha256": "de562de9413409f28012d29a8ed6fba9e66c431affd7530108d014b5bdadc342",
+      "bytes": 9345
     },
     {
       "path": "units/02-vowels/lessons/vowels-06-ri-an-ah.json",
-      "sha256": "71c0893225fe04374bc5e91cde5f547d41e4bad957fd0463344adb112344e7c5",
-      "bytes": 6493
+      "sha256": "7d5ce3469f1189dbbe6f6abc6cb9bc735c80f536194838d1da4431fae8ec6c92",
+      "bytes": 12317
     },
     {
       "path": "units/02-vowels/lessons/vowels-07-review.json",
@@ -69,6 +74,146 @@
       "bytes": 984
     },
     {
+      "path": "units/03-consonants/lessons/consonants-01-ka-varg.json",
+      "sha256": "013e441c333846a31d82f02551ba4ef6ae272d0f3ed2ed9f2eb70ed5f95445c1",
+      "bytes": 14373
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-02-cha-varg.json",
+      "sha256": "f7b1e7fa4f145f34f149efd0105fd3fdc32335e05c8a56bdbfab8acbb6eae1a1",
+      "bytes": 14765
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-03-tta-varg.json",
+      "sha256": "60aca2a4d8db5cff16fdec8ce39af05458d8a3b7664a3f8b8a76ed9c94dc3d41",
+      "bytes": 13814
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-04-ta-varg.json",
+      "sha256": "3ba228fc79a8e07fc4b072517fab47a373a7b37cf0d97c083739a69b00acada6",
+      "bytes": 15150
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-05-pa-varg.json",
+      "sha256": "874db909189fa63cfcd5373ed797ad82d3ea9f0acd9bc8038454e744f789ed12",
+      "bytes": 13297
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-06-ya-ra-la-va.json",
+      "sha256": "a18b5f25bd1df38e09cc440515bba506b2bbea2864d83beb5f55a573f23239a9",
+      "bytes": 10272
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-07-sha-sa-ha.json",
+      "sha256": "d8dcdac9efd4edeefa16deb5d6a06693e6f36ea2e6b2950930f9b33d60ea6270",
+      "bytes": 10975
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-08-conjuncts.json",
+      "sha256": "8f2555684b0fa966c32f5b0b7927d53586681a85c8d0f2691ec3d8fa553c5c21",
+      "bytes": 12053
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-09-lookalikes.json",
+      "sha256": "219ff1007b2008c2e119e3e5041405e3f174e449bbcf6096723548ae619fda97",
+      "bytes": 7320
+    },
+    {
+      "path": "units/03-consonants/lessons/consonants-10-quiz.json",
+      "sha256": "b15638e14ee10b05c8c5d9df0c3c527695b6b2ac76e500104ab75f54e90218a0",
+      "bytes": 3533
+    },
+    {
+      "path": "units/03-consonants/unit.json",
+      "sha256": "4ab2ef18c67d079f37d78a6e83d73265527646c05910b461d46f57e2a649696c",
+      "bytes": 1492
+    },
+    {
+      "path": "guide/pronunciation.json",
+      "sha256": "c99551e1b7b5a099359d89e0c38c0c447a9742cb2304d6efa249f881e550bed3",
+      "bytes": 18673
+    },
+    {
+      "path": "images/apple.png",
+      "sha256": "f0c8ee513418747eb30e5ced98fb3d2eb6705c9256f6c95965eb060d37de884d",
+      "bytes": 38848
+    },
+    {
+      "path": "images/arrow.png",
+      "sha256": "882c8e912ec428d6246628e3ed2f08b460bfbc64e6c1cd9201e28fedc59767d7",
+      "bytes": 27853
+    },
+    {
+      "path": "images/bag.png",
+      "sha256": "31a3a29b9c4f253cc077047c6357044017fecb0d685a284ea77a52655d332f35",
+      "bytes": 21911
+    },
+    {
+      "path": "images/basket.png",
+      "sha256": "f2156b2e3ea1c294f06f82c302f98deaef4344911e79c8072da9a422ccb0eba3",
+      "bytes": 39691
+    },
+    {
+      "path": "images/bear.png",
+      "sha256": "693d2376c5732c34762be642d3cdcddcddcebba0a5307af40658b81f7b49b1b1",
+      "bytes": 50892
+    },
+    {
+      "path": "images/books.png",
+      "sha256": "1bfb24f6a50930facfc2e0cba4e51636575f3c95b7faa42cc6ed057d7047052f",
+      "bytes": 15592
+    },
+    {
+      "path": "images/boy.png",
+      "sha256": "c75ca5803a72b661b59bbae6c8fa831fa0c7d8cb4e63b11dc3470236ef2f8135",
+      "bytes": 44190
+    },
+    {
+      "path": "images/broom.png",
+      "sha256": "adc17eec3433f74005292ecc76ddc5fc51d24f2c2041923148ad09a15206ad1b",
+      "bytes": 18778
+    },
+    {
+      "path": "images/cold.png",
+      "sha256": "77d33ade6b58d0b4c2577948000deac08ada5ee7dcd5fb9c60a43f0a69d56f37",
+      "bytes": 34653
+    },
+    {
+      "path": "images/door.png",
+      "sha256": "457247322c01ed85eefe223f8a0f1209fdc46a3fd3e9c39d7f5946fe55d8e109",
+      "bytes": 15209
+    },
+    {
+      "path": "images/drum.png",
+      "sha256": "33b421dbedb6c8306d9d01b3bc20a0b4f529b21e50cd4123647de0871cf945cf",
+      "bytes": 19363
+    },
+    {
+      "path": "images/duck.png",
+      "sha256": "840f3d1e06ba8ff32aa03b7ac6b30c21f1533a535f07fc4f32da2b4b662e4e5e",
+      "bytes": 31338
+    },
+    {
+      "path": "images/elephant.png",
+      "sha256": "54344c9eaa20f35819e014bb8b9e5358f6b962850e92665f163922d7bd6d9ec1",
+      "bytes": 38102
+    },
+    {
+      "path": "images/fish.png",
+      "sha256": "4e337806b697c24cdd74fb36aef466823169684ddfcb595e94cc141321402ddf",
+      "bytes": 30644
+    },
+    {
+      "path": "images/flower.png",
+      "sha256": "8c7b1dcf124ccfd4da18fe3093da7d2d7c6ffb738b719e2f35733b9eda5afb75",
+      "bytes": 39428
+    },
+    {
+      "path": "images/flowerpot.png",
+      "sha256": "66f455763dc16be5f42f56713c665b800cba63cb8f58b5159e452578013188e9",
+      "bytes": 27721
+    },
+    {
       "path": "images/glasses.png",
       "sha256": "243f56fdc3e4052f489e42b6b673468772a13b64325eba8f404f9e0f9f41ef0d",
       "bytes": 18911
@@ -79,9 +224,24 @@
       "bytes": 38078
     },
     {
+      "path": "images/kite.png",
+      "sha256": "314dd6a3f845aa13cd6cc6815b06f2ff154d35935a76f653cfd40187c113df7f",
+      "bytes": 26770
+    },
+    {
+      "path": "images/lion.png",
+      "sha256": "4012ba22d96ec41c3815c8965160c771f39ee7fec952ca60bf20dfcccc4e6cc0",
+      "bytes": 54735
+    },
+    {
       "path": "images/lotus.png",
       "sha256": "bb1c96f75912ee77ce0d12ecf4584a8ccfbdb17243ef7da108d5f6ae27e03dba",
       "bytes": 22146
+    },
+    {
+      "path": "images/luggage.png",
+      "sha256": "f05a94cf9c0509be0922f1abe3817757127957b4d33f3d86f1699553eef271cc",
+      "bytes": 22017
     },
     {
       "path": "images/mango.png",
@@ -99,9 +259,19 @@
       "bytes": 23310
     },
     {
+      "path": "images/nose.png",
+      "sha256": "eedc5034229f4f2b3a85faaacaebe9298fcbd608784dffbc98e846fed98ffbfd",
+      "bytes": 25784
+    },
+    {
       "path": "images/one.png",
       "sha256": "557f58e6ab2303d2f535a6cce6faddb5e8a1ba6e39ca1139de25550f29d7991a",
       "bytes": 24930
+    },
+    {
+      "path": "images/openbook.png",
+      "sha256": "257b4d6e15dcda83a0a8dddae752378965179894fe3f6a8cfda09d0647361155",
+      "bytes": 16764
     },
     {
       "path": "images/owl.png",
@@ -109,9 +279,34 @@
       "bytes": 30058
     },
     {
+      "path": "images/paper-test.png",
+      "sha256": "377e7018c8ee9dc139daee9625d8203725b43b23907d48e24c7ddebec81c5c9e",
+      "bytes": 11294
+    },
+    {
+      "path": "images/pigeon.png",
+      "sha256": "41b3ceb2e97229f6c53548ab57d62c4f89581b0354041e51e4f2471b05b846dd",
+      "bytes": 48531
+    },
+    {
       "path": "images/pomegranate.png",
       "sha256": "2590a823307141e0d61c1716c5bf58805201d7f36dde06b309d04309b33654fd",
       "bytes": 24869
+    },
+    {
+      "path": "images/rabbit.png",
+      "sha256": "65195d84557abc046508fb7f7de67e1820a61ea6698f3b27921e9ede68d1dd96",
+      "bytes": 34519
+    },
+    {
+      "path": "images/rain.png",
+      "sha256": "369c10ede9bbd559e38e3c24f36fc402d5ee004d710d00dd439a6e193eaaa059",
+      "bytes": 29317
+    },
+    {
+      "path": "images/rope.png",
+      "sha256": "e4741a0d65bf3bfa0082ce53c1012bd2a4a6a4c49935fff1dc02f2fb47687022",
+      "bytes": 42802
     },
     {
       "path": "images/sad.png",
@@ -124,6 +319,21 @@
       "bytes": 30107
     },
     {
+      "path": "images/school.png",
+      "sha256": "a5163301cfd57ae3696a90b855e7221f8eb2ec7f4ecd8299e186b7f096364234",
+      "bytes": 32440
+    },
+    {
+      "path": "images/ship.png",
+      "sha256": "1f359c5bbac37912a96c90726eafeafedfcd94a20626e7822d4454e14ca3027f",
+      "bytes": 18405
+    },
+    {
+      "path": "images/spoon.png",
+      "sha256": "f7ed03c19d9da5786fb0b961f0d099b994d1547d56c7a3d576058bfd4347b1cc",
+      "bytes": 18962
+    },
+    {
       "path": "images/sugarcane.png",
       "sha256": "5cea4f5e7a2ca5fabe7dfd6ba6bc4c8ad50338eb33ef1ba5342632eb565a7c4e",
       "bytes": 17714
@@ -134,14 +344,69 @@
       "bytes": 17351
     },
     {
+      "path": "images/thread.png",
+      "sha256": "b2029744d476c3fd851533a0daa270f9fd1fb4eb6f74c9cff87d36916febfdfc",
+      "bytes": 35290
+    },
+    {
+      "path": "images/tomato.png",
+      "sha256": "39e5e86d87cad5f83da1b69e8f7404dabfa2e58940ed8384de56e5c7ef149b89",
+      "bytes": 38557
+    },
+    {
+      "path": "images/tongue-curl.png",
+      "sha256": "34d18d461584f50a16cf278c0a955f827875cb410bf4448af7d1a0ce1717bc3a",
+      "bytes": 10732
+    },
+    {
+      "path": "images/tongue-flap.png",
+      "sha256": "80d7db92c1842315c26fab2d520544c1eed586158412ea6342cf4f7ce1cd0df4",
+      "bytes": 12068
+    },
+    {
+      "path": "images/tongue-teeth.png",
+      "sha256": "6fada52b8c47cb8575d659c76d9b65af3d59852f4bc485c13f6bb39bb0a45c23",
+      "bytes": 11282
+    },
+    {
+      "path": "images/tree.png",
+      "sha256": "0202bf9eef48ef19d59b661292b1672c57f9e5ad69242ccfe4aca14094fcadbf",
+      "bytes": 42920
+    },
+    {
+      "path": "images/trident.png",
+      "sha256": "2ea3f063b09f8033ea8ad4e613cb834e4b335a2ebaef4590c67076f54241ac0c",
+      "bytes": 21659
+    },
+    {
       "path": "images/trophy.png",
       "sha256": "dbd203309aaff53df7453b05bf0720477c71785f147d03aee96878652a08b194",
       "bytes": 25890
     },
     {
+      "path": "images/umbrella.png",
+      "sha256": "e299c51dfe23ab4d69fc8f43ba91a31adf249b26db2bec0236c65021fe61e6a5",
+      "bytes": 24629
+    },
+    {
+      "path": "images/watch.png",
+      "sha256": "deb7875601a85d23ad55603278df7141189c115c1b72c00238ebb2cb9c0c4ea2",
+      "bytes": 28523
+    },
+    {
+      "path": "images/watermelon.png",
+      "sha256": "cede1b85f7dcbb6beebb4f2009889582b64d5e4492e11708709abd4f4593fc4b",
+      "bytes": 27693
+    },
+    {
       "path": "images/woman.png",
       "sha256": "0f256649201a8d3557fd2aa7ebb1d95a8b044e86e014b7cbf9ce20ded43c6bbd",
       "bytes": 51962
+    },
+    {
+      "path": "images/worker.png",
+      "sha256": "2d67368670f91411eff4cc613c6cf29808237f80c5a1510873c73c6ad3eb6729",
+      "bytes": 28646
     },
     {
       "path": "images/writing.png",

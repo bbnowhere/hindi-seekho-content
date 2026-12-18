@@ -1,0 +1,150 @@
+{
+  "id": "consonants-10-quiz",
+  "title": "Consonants quiz",
+  "titleHindi": "व्यंजन: दोहराना",
+  "image": "images/trophy.png",
+  "description": "All the consonants and words from this unit, mixed together.",
+  "estimatedMinutes": 6,
+  "items": [],
+  "pronunciationNotes": [
+    {
+      "id": "note-quiz-tip",
+      "title": "Remember",
+      "body": "h in the romanisation = a puff of air. Capital T, D, N, R = curl your tongue."
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-10-quiz-letters",
+      "type": "readPick",
+      "title": "Quiz: consonants",
+      "itemIds": [
+        "letter-ka",
+        "letter-kha",
+        "letter-ga",
+        "letter-gha",
+        "letter-nga",
+        "letter-cha",
+        "letter-chha",
+        "letter-ja",
+        "letter-jha",
+        "letter-nya",
+        "letter-tta",
+        "letter-ttha",
+        "letter-dda",
+        "letter-ddha",
+        "letter-nna",
+        "letter-ta",
+        "letter-tha",
+        "letter-da",
+        "letter-dha",
+        "letter-na",
+        "letter-pa",
+        "letter-pha",
+        "letter-ba",
+        "letter-bha",
+        "letter-ma",
+        "letter-ya",
+        "letter-ra",
+        "letter-la",
+        "letter-va",
+        "letter-sha",
+        "letter-ssha",
+        "letter-sa",
+        "letter-ha",
+        "letter-ksha",
+        "letter-tra",
+        "letter-gya",
+        "letter-shra",
+        "letter-rra",
+        "letter-rrha"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 12
+    },
+    {
+      "id": "consonants-10-quiz-words",
+      "type": "readPick",
+      "title": "Quiz: words",
+      "itemIds": [
+        "word-kabootar",
+        "word-khargosh",
+        "word-gamlaa",
+        "word-gharee",
+        "word-chammach",
+        "word-chhatree",
+        "word-jahaaz",
+        "word-jhaaroo",
+        "word-tamaatar",
+        "word-thandaa",
+        "word-daliyaa",
+        "word-dhol",
+        "word-baan",
+        "word-tarbooz",
+        "word-thailaa",
+        "word-darvaazaa",
+        "word-dhaagaa",
+        "word-naak",
+        "word-patang",
+        "word-phool",
+        "word-batakh",
+        "word-bhaaloo",
+        "word-machhlee",
+        "word-yaatree",
+        "word-rassee",
+        "word-larkaa",
+        "word-varshaa",
+        "word-sher",
+        "word-shatkon",
+        "word-seb",
+        "word-haathee",
+        "word-kakshaa",
+        "word-trishool",
+        "word-gyaan",
+        "word-shramik",
+        "word-per",
+        "word-parhnaa"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 10
+    },
+    {
+      "id": "consonants-10-quiz-pairs",
+      "type": "minimalPair",
+      "title": "Quiz: hear the difference",
+      "pairs": [
+        {
+          "a": "word-kaal",
+          "b": "word-khaal",
+          "question": "Which one has the breathy sound?",
+          "answer": "b"
+        },
+        {
+          "a": "word-daal",
+          "b": "word-daal-branch",
+          "question": "Which one is said with a curled tongue?",
+          "answer": "b"
+        },
+        {
+          "a": "word-phal",
+          "b": "word-pal",
+          "question": "Which one has the breathy sound?",
+          "answer": "a"
+        },
+        {
+          "a": "word-naataa-short",
+          "b": "word-naataa",
+          "question": "Which one has a curled-tongue t?",
+          "answer": "a"
+        }
+      ]
+    }
+  ]
+}

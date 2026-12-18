@@ -1,0 +1,185 @@
+{
+  "id": "consonants-09-lookalikes",
+  "title": "Lookalikes and ड़ ढ़",
+  "symbol": "ड़ ढ़",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-rra",
+      "kind": "letter",
+      "hindi": "ड़",
+      "roman": "Ra",
+      "pronunciation": "ruh (flap)",
+      "pronunciationTip": "Curl your tongue back, then flick it forward past the roof of your mouth. ड़ never starts a word: it comes in the middle or at the end, as in पेड़.",
+      "english": "consonant 'Ra'",
+      "soundsLike": "a quick flick of a curled tongue: between 'd' and 'r'",
+      "outline": "M53.5 54.6 Q51.3 54.6 49.1 55 Q46.9 55.5 45.1 56.3 Q42 54.3 39.5 51.6 Q37 48.9 37 45.2 Q37 41 39.8 38.8 Q42.6 36.7 48.5 36.7 L57.2 36.7 L57.2 30.2 L29.5 30.2 L29.5 25 L70.5 25 L70.5 30.2 L63.2 30.2 L63.2 41.8 L48.6 41.8 Q45.6 41.8 44.3 42.8 Q42.9 43.8 42.9 45.7 Q42.9 47.1 43.9 48.4 Q44.8 49.7 46 50.6 Q47.8 50 49.9 49.6 Q52 49.2 54.1 49.2 Q60.1 49.2 63.2 52 Q66.4 54.8 66.4 59.6 Q66.4 62.9 64.9 65.5 Q63.4 68 60.2 69.5 Q57 71 52 71 Q45.6 71 40.6 68.5 Q35.6 66 31.7 62.2 L35.4 57.3 Q39.3 61.4 43.3 63.5 Q47.3 65.5 51.8 65.5 Q56.2 65.5 58.3 64 Q60.4 62.6 60.4 59.8 Q60.4 57.4 58.8 56 Q57.2 54.6 53.5 54.6 ZM45.9 80.9 Q45.9 79.1 47.1 77.9 Q48.3 76.6 50 76.6 Q51.7 76.6 52.8 77.9 Q54 79.1 54 80.9 Q54 82.8 52.8 84 Q51.7 85.2 50 85.2 Q48.3 85.2 47.1 84 Q45.9 82.8 45.9 80.9 Z",
+      "strokes": [
+        {
+          "path": "M59.8 28.3 L59.8 38.3 L58.8 39.3 L43.8 39.8 L40.3 43.3 L40.3 47.3 L41.3 49.8 L43.8 52.3 L45.3 52.8 L55.8 51.8 L60.3 53.3 L62.3 55.3 L63.3 58.3 L62.3 64.3 L58.3 67.3 L50.8 68.3 L43.3 66.8 L35.8 61.8"
+        },
+        {
+          "path": "M32.3 27.3 L59.3 27.3 L59.8 27.8 L67.8 27.3"
+        },
+        {
+          "path": "M50 80 L50.4 80.4"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "पेड़",
+        "roman": "peR",
+        "english": "tree"
+      },
+      "image": "images/tree.png"
+    },
+    {
+      "id": "letter-rrha",
+      "kind": "letter",
+      "hindi": "ढ़",
+      "roman": "Rha",
+      "pronunciation": "rhuh (flap)",
+      "pronunciationTip": "The same flick as ड़, with a breath after it. It never starts a word, as in पढ़ना.",
+      "english": "consonant 'Rha'",
+      "soundsLike": "ड़ with a breath after it",
+      "outline": "M51.4 71 Q45.7 71 41.3 68.9 Q36.9 66.9 34.5 63 Q32.1 59.2 32.1 53.8 Q32.1 46 37.2 41.8 Q42.3 37.6 52.6 37.6 L56.4 37.6 L55.3 39.9 L55.3 30.2 L28.7 30.2 L28.7 25 L71.3 25 L71.3 30.2 L61.2 30.2 L61.2 42.8 L53.8 42.8 Q46.4 42.8 42.2 45.4 Q38 47.9 38 54.1 Q38 58.9 40.8 62 Q43.7 65.1 49.1 65.9 Q49.7 66 50.7 65.9 Q51.7 65.9 52.3 65.9 Q56.5 65.9 59.2 64.2 Q61.8 62.5 61.8 59.5 Q61.8 57.3 60.6 56.1 Q59.4 54.8 57 54.8 Q54.5 54.8 53.1 56.2 Q51.7 57.6 51.7 60.2 Q51.7 62.3 52.5 64.2 Q53.3 66.2 54.9 68.3 L49.9 68.9 Q48.1 66.4 47.2 64.1 Q46.3 61.8 46.3 59.4 Q46.3 55 49.1 52.4 Q51.9 49.8 57.1 49.8 Q60.6 49.8 62.9 51.2 Q65.1 52.5 66.2 54.7 Q67.4 56.9 67.4 59.5 Q67.4 64.6 63.1 67.8 Q58.8 71 51.4 71 ZM45.7 80.9 Q45.7 79.1 47 77.9 Q48.2 76.6 49.8 76.6 Q51.5 76.6 52.7 77.9 Q53.9 79.1 53.9 80.9 Q53.9 82.8 52.7 84 Q51.5 85.2 49.8 85.2 Q48.2 85.2 47 84 Q45.7 82.8 45.7 80.9 Z",
+      "strokes": [
+        {
+          "path": "M58.3 28.3 L58.3 39.3 L57.8 39.8 L48.3 40.3 L42.8 41.8 L39.8 43.3 L37.8 45.3 L35.3 49.8 L35.3 57.8 L37.3 62.3 L40.3 65.3 L45.8 67.8 L49.8 67.3 L49.8 63.3 L48.8 59.3 L49.8 55.8 L52.8 52.8 L55.8 52.3 L60.8 52.8 L63.3 55.3 L64.3 57.3 L64.3 61.8 L60.8 66.3 L54.8 68.3 L50.3 67.8"
+        },
+        {
+          "path": "M31.3 27.3 L57.3 27.3 L57.8 27.8 L68.8 27.3"
+        },
+        {
+          "path": "M50 80 L50.4 80.4"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "पढ़ना",
+        "roman": "paRhnaa",
+        "english": "to read; reading"
+      },
+      "image": "images/openbook.png"
+    },
+    {
+      "id": "word-per",
+      "kind": "word",
+      "hindi": "पेड़",
+      "roman": "peR",
+      "pronunciation": "PAYR",
+      "pronunciationTip": "End with the flick of ड़.",
+      "english": "tree",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "पेड़ पर चिड़िया है।",
+        "roman": "peR par chiRiyaa hai.",
+        "english": "There is a bird in the tree."
+      },
+      "image": "images/tree.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-parhnaa",
+      "kind": "word",
+      "hindi": "पढ़ना",
+      "roman": "paRhnaa",
+      "pronunciation": "PURH-naa",
+      "pronunciationTip": "ढ़: flick of the tongue with a breath.",
+      "english": "to read; reading",
+      "partOfSpeech": "verb",
+      "example": {
+        "hindi": "मुझे पढ़ना पसंद है।",
+        "roman": "mujhe paRhnaa pasand hai.",
+        "english": "I like reading."
+      },
+      "image": "images/openbook.png",
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-flap",
+      "title": "The flick: ड़ and ढ़",
+      "body": "ड़ and ढ़ are ड and ढ with a dot underneath. Curl your tongue back, then flick it forward so it slaps lightly past the roof of your mouth. They never start a word.",
+      "image": "images/tongue-flap.png"
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-09-learn-flaps",
+      "type": "learn",
+      "title": "Meet ड़ and ढ़",
+      "itemIds": [
+        "letter-rra",
+        "letter-rrha",
+        "word-per",
+        "word-parhnaa"
+      ]
+    },
+    {
+      "id": "consonants-09-trace-flaps",
+      "type": "trace",
+      "title": "Write ड़ and ढ़",
+      "itemIds": [
+        "letter-rra",
+        "letter-rrha"
+      ]
+    },
+    {
+      "id": "consonants-09-info",
+      "type": "info",
+      "title": "Spot the difference",
+      "cards": [
+        {
+          "id": "card-dha-gha",
+          "title": "ध or घ?",
+          "body": "ध has a small loop at the top left. घ has no loop: its left side is open, like a curve.",
+          "hindi": "ध  घ",
+          "roman": "dha   gha"
+        },
+        {
+          "id": "card-bha-ma",
+          "title": "भ or म?",
+          "body": "भ has a little tail on the left, below the top line. म is closed with a straight line and no tail.",
+          "hindi": "भ  म",
+          "roman": "bha   ma"
+        },
+        {
+          "id": "card-ba-va",
+          "title": "ब or व?",
+          "body": "ब has a short line across the middle of its loop. व is an empty loop.",
+          "hindi": "ब  व",
+          "roman": "ba   va"
+        },
+        {
+          "id": "card-nga-rra",
+          "title": "ङ or ड़?",
+          "body": "ङ has a dot on its right side. ड़ has a dot underneath.",
+          "hindi": "ङ  ड़",
+          "roman": "nga   Ra"
+        }
+      ]
+    },
+    {
+      "id": "consonants-09-pick",
+      "type": "readPick",
+      "title": "Practice: lookalikes",
+      "itemIds": [
+        "letter-dha",
+        "letter-gha",
+        "letter-bha",
+        "letter-ma",
+        "letter-ba",
+        "letter-va",
+        "letter-nga",
+        "letter-rra"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman"
+      ],
+      "questionCount": 10
+    }
+  ]
+}

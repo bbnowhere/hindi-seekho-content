@@ -1,0 +1,293 @@
+{
+  "id": "consonants-06-ya-ra-la-va",
+  "title": "य र ल व",
+  "symbol": "य र",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-ya",
+      "kind": "letter",
+      "hindi": "य",
+      "roman": "ya",
+      "pronunciation": "yuh",
+      "pronunciationTip": "A plain y.",
+      "english": "consonant 'ya'",
+      "soundsLike": "the 'y' in 'yes'",
+      "outline": "M72 25 L72 30.2 L64.4 30.2 L64.4 71 L58.4 71 L58.4 55 L60.1 56.9 Q57.9 58.7 55.1 60 Q52.2 61.2 48 61.2 Q40.8 61.2 36.6 57.1 Q32.4 52.9 30.5 44.5 Q36.2 43.5 38.7 41.7 Q41.2 40 41.2 37 Q41.2 34.7 39.9 32.6 Q38.7 30.5 36.6 29.1 L39.8 30.2 L28 30.2 L28 25 L72 25 ZM41 30.2 L43 28.7 Q45.1 30.7 46.1 33 Q47.1 35.3 47.1 37.7 Q47.1 41.6 44.9 44.2 Q42.7 46.7 37.9 48.3 Q39.2 52.1 41.5 54.1 Q43.9 56 47.9 56 Q51.9 56 54.7 54 Q57.5 52.1 59.5 49.5 L58.4 53.3 L58.4 30.2 L41 30.2 Z",
+      "strokes": [
+        {
+          "path": "M41.8 28.3 L43.8 36.3 L43.8 39.3 L41.8 43.3 L35.3 46.8 L35.3 49.8 L37.3 53.8 L39.8 56.3 L44.3 58.3 L52.3 58.3 L55.8 56.3 L61.3 54.8"
+        },
+        {
+          "path": "M61.3 28.3 L61.3 67.8"
+        },
+        {
+          "path": "M30.8 27.3 L39.8 27.3 L40.3 27.8 L42.8 27.3 L60.3 27.3 L60.8 27.8 L69.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "यात्री",
+        "roman": "yaatree",
+        "english": "traveller, passenger"
+      },
+      "image": "images/luggage.png"
+    },
+    {
+      "id": "letter-ra",
+      "kind": "letter",
+      "hindi": "र",
+      "roman": "ra",
+      "pronunciation": "ruh",
+      "pronunciationTip": "Tap the tip of your tongue once behind your top teeth. Don't roll it and don't say the English \"r\".",
+      "english": "consonant 'ra'",
+      "soundsLike": "a quick tap, like the 't' in American 'water'",
+      "outline": "M55.3 30.2 L57.7 29.1 Q58.5 31 58.8 32.9 Q59.2 34.7 59.2 37.1 Q59.2 41.2 57.5 44.1 Q55.8 47 52.8 49.1 Q49.9 51.2 45.9 52.9 L46 52.1 Q48.1 54.6 50.7 57.3 Q53.3 60 56.3 62.6 Q59.2 65.3 62.2 67.9 L57.9 71.9 Q52.1 66.6 47.9 62.2 Q43.7 57.8 40.8 53.7 Q39 51.1 38.2 49.2 Q37.4 47.2 37.4 45.6 Q37.4 43.9 38.5 42.9 Q39.5 41.8 41.3 41.8 Q43.3 41.8 45.2 43.3 Q47 44.7 48.9 47.1 L45.2 46.2 Q49.4 44.8 51.3 42.3 Q53.3 39.8 53.3 36.4 Q53.3 34.2 52.7 32.1 Q52.1 30 51.3 29.2 L54.7 30.2 L34.3 30.2 L34.3 25 L65.7 25 L65.7 30.2 L55.3 30.2 Z",
+      "strokes": [
+        {
+          "path": "M55.3 28.3 L56.3 38.3 L54.3 43.8 L50.3 47.3 L46.3 48.3 L43.3 48.3 L41.8 46.3"
+        },
+        {
+          "path": "M43.3 48.3 L44.8 54.8 L52.3 62.3"
+        },
+        {
+          "path": "M37.3 27.3 L54.3 27.3 L54.8 27.8 L62.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "रस्सी",
+        "roman": "rassee",
+        "english": "rope"
+      },
+      "image": "images/rope.png"
+    },
+    {
+      "id": "letter-la",
+      "kind": "letter",
+      "hindi": "ल",
+      "roman": "la",
+      "pronunciation": "luh",
+      "pronunciationTip": "A clear, light l, with the tongue behind the top teeth.",
+      "english": "consonant 'la'",
+      "soundsLike": "the 'l' in 'love'",
+      "outline": "M24.4 30.2 L24.4 25 L75.6 25 L75.6 30.2 L68 30.2 L68 71 L62 71 L62 43 L65.2 45.3 Q64.1 44.8 63 44.7 Q62 44.5 61.1 44.5 Q58.6 44.5 56.6 45.7 Q54.6 46.8 53.2 49.5 Q51.9 52.1 51 56.7 L45.1 54.9 Q46.2 47.2 50.3 43.3 Q54.4 39.3 61.1 39.3 Q62.6 39.3 63.8 39.6 Q65.1 39.8 66 40.1 L66.2 41.7 L62 40.3 L62 30.2 L24.4 30.2 ZM49 48.5 Q47.7 46.7 45.8 45.6 Q43.9 44.5 41.2 44.5 Q37.7 44.5 35.7 46.6 Q33.7 48.7 33.7 52.2 Q33.7 56.4 36.8 60 Q39.9 63.5 46.7 67.4 L43.3 72 Q36 67.7 31.9 62.8 Q27.7 57.9 27.7 51.6 Q27.7 45.5 31.4 42.3 Q35 39.2 40.6 39.2 Q44.3 39.2 47 40.5 Q49.8 41.9 51.8 44.1 L49 48.5 Z",
+      "strokes": [
+        {
+          "path": "M48.8 52.8 L50.3 45.8 L44.8 42.3 L39.3 41.8 L35.8 42.8 L32.8 45.3 L31.3 47.8 L30.8 54.8 L32.8 59.8 L37.3 64.3 L41.8 67.3"
+        },
+        {
+          "path": "M47.3 43.8 L51.3 45.8 L55.8 42.8 L64.8 41.3"
+        },
+        {
+          "path": "M64.8 28.3 L64.8 67.8"
+        },
+        {
+          "path": "M27.3 27.3 L64.3 27.3 L64.8 27.8 L72.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "लड़का",
+        "roman": "laRkaa",
+        "english": "boy"
+      },
+      "image": "images/boy.png"
+    },
+    {
+      "id": "letter-va",
+      "kind": "letter",
+      "hindi": "व",
+      "roman": "va",
+      "pronunciation": "vuh",
+      "pronunciationTip": "Your top teeth touch your lower lip only lightly. Many speakers say it closer to \"w\" in some words.",
+      "english": "consonant 'va'",
+      "soundsLike": "between 'v' and 'w', as in 'vine' said with soft lips",
+      "outline": "M71.1 30.2 L63.5 30.2 L63.5 71 L57.5 71 L57.5 56.3 L59.5 57.5 Q57.3 60 54.1 61.2 Q50.8 62.5 46.7 62.5 Q42.7 62.5 39.4 61 Q36.2 59.5 34.2 56.6 Q32.3 53.7 32.3 49.6 Q32.3 43 36.6 39.8 Q40.9 36.7 47.6 36.7 Q49.7 36.7 51.5 36.9 Q53.3 37.1 54.9 37.5 L54.5 42.8 Q53 42.4 51.4 42.3 Q49.8 42.1 47.9 42.1 Q43.7 42.1 41 44 Q38.3 46 38.3 49.8 Q38.3 53.1 40.5 55.1 Q42.6 57.2 46.7 57.2 Q50.4 57.2 53.4 55.5 Q56.4 53.8 58.3 51.1 L57.5 54.7 L57.5 30.2 L28.9 30.2 L28.9 25 L71.1 25 L71.1 30.2 Z",
+      "strokes": [
+        {
+          "path": "M51.3 39.3 L45.8 39.3 L41.8 40.3 L37.8 42.8 L35.8 45.8 L35.3 49.3 L35.8 53.3 L36.8 55.3 L42.3 59.3 L47.3 59.8 L51.8 59.3 L54.3 57.8 L60.3 56.3"
+        },
+        {
+          "path": "M60.3 28.3 L60.3 67.8"
+        },
+        {
+          "path": "M31.8 27.3 L59.8 27.3 L60.3 27.8 L68.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "वर्षा",
+        "roman": "varshaa",
+        "english": "rain"
+      },
+      "image": "images/rain.png"
+    },
+    {
+      "id": "word-yaatree",
+      "kind": "word",
+      "hindi": "यात्री",
+      "roman": "yaatree",
+      "pronunciation": "YAA-tree",
+      "pronunciationTip": "त्र: soft t straight into a tapped r.",
+      "english": "traveller, passenger",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "यात्री बस में है।",
+        "roman": "yaatree bas mein hai.",
+        "english": "The passenger is on the bus."
+      },
+      "image": "images/luggage.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-rassee",
+      "kind": "word",
+      "hindi": "रस्सी",
+      "roman": "rassee",
+      "pronunciation": "RUS-see",
+      "pronunciationTip": "र is a single tap of the tongue.",
+      "english": "rope",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "रस्सी लंबी है।",
+        "roman": "rassee lambee hai.",
+        "english": "The rope is long."
+      },
+      "image": "images/rope.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-larkaa",
+      "kind": "word",
+      "hindi": "लड़का",
+      "roman": "laRkaa",
+      "pronunciation": "LUR-kaa",
+      "pronunciationTip": "ड़ is a quick flick of the curled tongue.",
+      "english": "boy",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "लड़का खेल रहा है।",
+        "roman": "laRkaa khel rahaa hai.",
+        "english": "The boy is playing."
+      },
+      "image": "images/boy.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-varshaa",
+      "kind": "word",
+      "hindi": "वर्षा",
+      "roman": "varshaa",
+      "pronunciation": "VUR-shaa",
+      "pronunciationTip": "The र above ष (र्ष) is said before it: var-shaa.",
+      "english": "rain",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "आज वर्षा हो रही है।",
+        "roman": "aaj varshaa ho rahee hai.",
+        "english": "It is raining today."
+      },
+      "image": "images/rain.png",
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-r-tap",
+      "title": "र is a tap",
+      "body": "Hindi र is a single quick tap of the tongue behind the top teeth, like the 't' in American 'water' or the r in Spanish 'pero'. It is never the English r."
+    },
+    {
+      "id": "note-va",
+      "title": "व: v or w?",
+      "body": "व is between English v and w. Touch your top teeth to your lower lip very lightly. You will hear both \"v\" and \"w\" from native speakers."
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-06-ya-ra-la-va-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-ya",
+        "letter-ra",
+        "letter-la",
+        "letter-va"
+      ]
+    },
+    {
+      "id": "consonants-06-ya-ra-la-va-trace",
+      "type": "trace",
+      "title": "Write the letters",
+      "itemIds": [
+        "letter-ya",
+        "letter-ra",
+        "letter-la",
+        "letter-va"
+      ]
+    },
+    {
+      "id": "consonants-06-ya-ra-la-va-learn-words",
+      "type": "learn",
+      "title": "Words with these letters",
+      "itemIds": [
+        "word-yaatree",
+        "word-rassee",
+        "word-larkaa",
+        "word-varshaa"
+      ]
+    },
+    {
+      "id": "consonants-06-ya-ra-la-va-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-ya",
+        "letter-ra",
+        "letter-la",
+        "letter-va"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 8,
+      "distractorIds": [
+        "letter-da",
+        "letter-dha",
+        "letter-na",
+        "letter-pa",
+        "letter-pha",
+        "letter-ba",
+        "letter-bha",
+        "letter-ma"
+      ]
+    },
+    {
+      "id": "consonants-06-ya-ra-la-va-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-yaatree",
+        "word-rassee",
+        "word-larkaa",
+        "word-varshaa"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 8,
+      "distractorIds": [
+        "word-naak",
+        "word-patang",
+        "word-phool",
+        "word-batakh",
+        "word-bhaaloo",
+        "word-machhlee"
+      ]
+    }
+  ]
+}

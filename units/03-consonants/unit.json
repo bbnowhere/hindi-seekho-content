@@ -1,0 +1,51 @@
+{
+  "id": "unit-03-consonants",
+  "order": 3,
+  "title": "Consonants",
+  "titleHindi": "व्यंजन",
+  "symbol": "क",
+  "description": "All the Hindi consonants, family by family, with a word and picture for each.",
+  "free": true,
+  "lessons": [
+    {
+      "id": "consonants-01-ka-varg",
+      "path": "units/03-consonants/lessons/consonants-01-ka-varg.json"
+    },
+    {
+      "id": "consonants-02-cha-varg",
+      "path": "units/03-consonants/lessons/consonants-02-cha-varg.json"
+    },
+    {
+      "id": "consonants-03-tta-varg",
+      "path": "units/03-consonants/lessons/consonants-03-tta-varg.json"
+    },
+    {
+      "id": "consonants-04-ta-varg",
+      "path": "units/03-consonants/lessons/consonants-04-ta-varg.json"
+    },
+    {
+      "id": "consonants-05-pa-varg",
+      "path": "units/03-consonants/lessons/consonants-05-pa-varg.json"
+    },
+    {
+      "id": "consonants-06-ya-ra-la-va",
+      "path": "units/03-consonants/lessons/consonants-06-ya-ra-la-va.json"
+    },
+    {
+      "id": "consonants-07-sha-sa-ha",
+      "path": "units/03-consonants/lessons/consonants-07-sha-sa-ha.json"
+    },
+    {
+      "id": "consonants-08-conjuncts",
+      "path": "units/03-consonants/lessons/consonants-08-conjuncts.json"
+    },
+    {
+      "id": "consonants-09-lookalikes",
+      "path": "units/03-consonants/lessons/consonants-09-lookalikes.json"
+    },
+    {
+      "id": "consonants-10-quiz",
+      "path": "units/03-consonants/lessons/consonants-10-quiz.json"
+    }
+  ]
+}

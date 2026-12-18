@@ -43,6 +43,9 @@ units/
     unit.json
     lessons/
       vowels-01-a-aa.json     ← one lesson: its items, pronunciation notes and activities
+  03-consonants/
+guide/
+  pronunciation.json          ← the Pronunciation Guide (topics, cards, minimal-pair practice)
 images/                       ← pictures, referenced as "images/kamal.png"
 schema/types.ts               ← the exact format of every file (for reference)
 scripts/                      ← the checking and publishing scripts
@@ -149,12 +152,33 @@ Every item shows three lines plus the meaning:
 { "id": "x-learn", "type": "learn", "title": "Meet the letters", "itemIds": ["letter-a", "letter-aa"] }
 { "id": "x-pick", "type": "readPick", "title": "Practice", "itemIds": ["letter-a", "letter-aa"],
   "modes": ["roman-to-hindi", "hindi-to-roman", "sound-to-hindi"], "questionCount": 6, "distractorIds": [] }
+{ "id": "x-trace", "type": "trace", "title": "Write the letters", "itemIds": ["letter-a", "letter-aa"] }
+{ "id": "x-pairs", "type": "minimalPair", "title": "Hear the difference", "pairs": [
+  { "a": "word-kaal", "b": "word-khaal", "question": "Which one has the breathy sound?", "answer": "b",
+    "explanation": "खाल starts with ख: k with a puff of air." } ] }
 ```
 
 Read & pick modes: `roman-to-hindi`, `hindi-to-roman`, `english-to-hindi`, `hindi-to-english`, `sound-to-hindi` (uses `soundsLike`, so only for letters).
 `distractorIds` are extra items (usually from earlier lessons) used as wrong answers.
 
+`trace` only works for letters that have `outline` and `strokes` (see "Letter shapes and strokes" below).
+
+`minimalPair` shows two words and asks a question; `answer` is `"a"` or `"b"`. The words can come from any lesson or guide topic.
+
 `pronunciationNotes` (shown on the lesson's Pronunciation tab) use the same card format as `info` cards; `hindi`, `roman`, `pronunciation`, `english` on a card are optional.
+
+## Letter shapes and strokes (for tracing)
+
+Every letter item has two drawing fields, both in a 100 × 100 box (x to the right, y downwards, the top line at y ≈ 27):
+
+- `outline`: the letter's exact shape from the Noto Sans Devanagari font. **Never edit it by hand**: run `npm run shapes`, which fills in (or updates) the outline of every letter item from its `hindi` text. `npm run shapes -- --bounds` prints each letter's size.
+- `strokes`: the pen movements, in writing order: `{ "path": "M40 30 L42 50 L55 52" }` = start at (40, 30), draw to (42, 50), then to (55, 52). A stroke with only one point after `M` and a tiny `L` is a dot (e.g. the dot under ड़).
+
+Writing order used so far: the body of the letter first, then the vertical bar, then the top line (शिरोरेखा), then dots and marks. Stroke order is marked for teacher review: if a teacher prefers a different order, just reorder the strokes.
+
+## The Pronunciation Guide
+
+`guide/pronunciation.json` holds the standalone Pronunciation Guide (Home → Pronunciation Guide). Each topic has `cards` (same format as info cards), its own `items` (words used only by the guide; ids must still be unique across all content) and optional `practice` minimal pairs, which may also use words from lessons.
 
 ## Add a new unit
 

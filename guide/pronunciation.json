@@ -1,0 +1,532 @@
+{
+  "id": "pronunciation-guide",
+  "title": "Pronunciation Guide",
+  "intro": "Hindi has a few sounds English does not. These short topics show where to put your tongue and lips, with pairs of words to practise telling apart.",
+  "topics": [
+    {
+      "id": "guide-aspiration",
+      "title": "Breathy sounds",
+      "titleHindi": "क / ख",
+      "summary": "k or kh? The puff of air changes the word.",
+      "image": "images/paper-test.png",
+      "cards": [
+        {
+          "id": "guide-aspiration-1",
+          "title": "Two kinds of k",
+          "body": "Hindi has two kinds of k: क with no breath, and ख with a strong puff of air. English speakers make both without noticing (\"skin\" vs \"kin\"), but in Hindi they make different words."
+        },
+        {
+          "id": "guide-aspiration-2",
+          "title": "The paper test",
+          "body": "Hold a strip of paper (or your palm) in front of your lips.\n\nSay क (ka): the paper should stay still.\nSay ख (kha): the paper should move.",
+          "image": "images/paper-test.png"
+        },
+        {
+          "id": "guide-aspiration-3",
+          "title": "h means breath",
+          "body": "In this app an h after a consonant means \"add a puff of air\": kh, gh, chh, jh, Th, Dh, th, dh, ph, bh.\n\nSo th is a t with breath, never the \"th\" in \"think\". And ph is a p with breath (many people also say it like f)."
+        },
+        {
+          "id": "guide-aspiration-4",
+          "title": "All the pairs",
+          "body": "क / ख   ग / घ\nच / छ   ज / झ\nट / ठ   ड / ढ\nत / थ   द / ध\nप / फ   ब / भ",
+          "hindi": "क ख ग घ च छ ज झ",
+          "roman": "ka kha ga gha cha chha ja jha"
+        }
+      ],
+      "items": [],
+      "practice": [
+        {
+          "a": "word-kaal",
+          "b": "word-khaal",
+          "question": "Which word has the breathy sound?",
+          "answer": "b",
+          "explanation": "खाल (skin) starts with ख. काल (time) starts with क."
+        },
+        {
+          "a": "word-chaal",
+          "b": "word-chhaal",
+          "question": "Which word has the breathy sound?",
+          "answer": "b",
+          "explanation": "छाल (bark) starts with छ. चाल (a move) starts with च."
+        },
+        {
+          "a": "word-phal",
+          "b": "word-pal",
+          "question": "Which word has the breathy sound?",
+          "answer": "a",
+          "explanation": "फल (fruit) starts with फ. पल (moment) starts with प."
+        },
+        {
+          "a": "word-daan",
+          "b": "word-dhaan",
+          "question": "Which word has the breathy sound?",
+          "answer": "b",
+          "explanation": "धान (paddy) starts with ध. दान (donation) starts with द."
+        },
+        {
+          "a": "word-daal-branch",
+          "b": "word-dhaal",
+          "question": "Which word has the breathy sound?",
+          "answer": "b",
+          "explanation": "ढाल (shield) starts with ढ. डाल (branch) starts with ड."
+        },
+        {
+          "a": "word-khaal",
+          "b": "word-kaal",
+          "question": "Which word means \"time\"?",
+          "answer": "b",
+          "explanation": "काल (kaal, no breath) means time. खाल (khaal) means skin."
+        }
+      ]
+    },
+    {
+      "id": "guide-dental-retroflex",
+      "title": "Teeth or curled tongue",
+      "titleHindi": "त / ट",
+      "summary": "Two kinds of t, d and n: tongue on the teeth, or curled back.",
+      "image": "images/tongue-curl.png",
+      "cards": [
+        {
+          "id": "guide-dr-1",
+          "title": "Tongue on your teeth",
+          "body": "For त थ द ध न, touch the tip of your tongue to the back of your top teeth. It sounds softer than English t and d.",
+          "image": "images/tongue-teeth.png",
+          "hindi": "त थ द ध न",
+          "roman": "ta tha da dha na"
+        },
+        {
+          "id": "guide-dr-2",
+          "title": "Tongue curled back",
+          "body": "For ट ठ ड ढ ण, curl the tip of your tongue back and touch the roof of your mouth. This gives a hollow, heavier sound. The romanisation shows these with capital letters: T, Th, D, Dh, N.",
+          "image": "images/tongue-curl.png",
+          "hindi": "ट ठ ड ढ ण",
+          "roman": "Ta Tha Da Dha Na"
+        },
+        {
+          "id": "guide-dr-3",
+          "title": "Where does English fit?",
+          "body": "English t and d are made with the tongue just behind the teeth, on the gum ridge: in between the two Hindi kinds. Hindi listeners usually hear English t and d as the curled ट and ड."
+        }
+      ],
+      "items": [
+        {
+          "id": "word-pattaa",
+          "kind": "word",
+          "hindi": "पत्ता",
+          "roman": "pattaa",
+          "pronunciation": "PUT-taa",
+          "pronunciationTip": "Soft t (tongue on the teeth), held a little longer.",
+          "english": "leaf",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-pattaa-strap",
+          "kind": "word",
+          "hindi": "पट्टा",
+          "roman": "paTTaa",
+          "pronunciation": "PUT-taa",
+          "pronunciationTip": "Curled-tongue T, held a little longer.",
+          "english": "strap, belt; collar (for a dog)",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        }
+      ],
+      "practice": [
+        {
+          "a": "word-daal",
+          "b": "word-daal-branch",
+          "question": "Which word has the curled-tongue d?",
+          "answer": "b",
+          "explanation": "डाल (branch) has ड, curled tongue. दाल (lentils) has द, tongue on the teeth."
+        },
+        {
+          "a": "word-naataa-short",
+          "b": "word-naataa",
+          "question": "Which word has the curled-tongue t?",
+          "answer": "a",
+          "explanation": "नाटा (short) has ट. नाता (relationship) has त."
+        },
+        {
+          "a": "word-pattaa",
+          "b": "word-pattaa-strap",
+          "question": "Which word has the curled-tongue t?",
+          "answer": "b",
+          "explanation": "पट्टा (strap) has ट्ट. पत्ता (leaf) has त्त."
+        },
+        {
+          "a": "word-daal-branch",
+          "b": "word-daal",
+          "question": "Which word means \"lentils\"?",
+          "answer": "b",
+          "explanation": "दाल (lentils): tongue on the teeth."
+        }
+      ]
+    },
+    {
+      "id": "guide-nasal",
+      "title": "Nasal vowels",
+      "titleHindi": "ँ ं",
+      "summary": "The moon-dot ँ sends the vowel through your nose.",
+      "image": "images/nose.png",
+      "cards": [
+        {
+          "id": "guide-nasal-1",
+          "title": "Through the nose",
+          "body": "A dot ं or a moon-and-dot ँ on top of a letter means: let the vowel sound come out through your nose as well as your mouth, like the end of French \"bon\". There is no full n sound.",
+          "image": "images/nose.png"
+        },
+        {
+          "id": "guide-nasal-2",
+          "title": "How the app shows it",
+          "body": "In the romanisation we write an n (हैं = hain). In the sound-it-out line we write (n): HAI(n). The (n) means \"nasal\", not a real n."
+        },
+        {
+          "id": "guide-nasal-3",
+          "title": "It changes meaning",
+          "body": "है (hai) = is, but हैं (hain) = are. सास (saas) = mother-in-law, but साँस (saans) = breath.",
+          "hindi": "है  हैं",
+          "roman": "hai   hain"
+        }
+      ],
+      "items": [
+        {
+          "id": "word-hai",
+          "kind": "word",
+          "hindi": "है",
+          "roman": "hai",
+          "pronunciation": "HAI",
+          "english": "is",
+          "partOfSpeech": "verb",
+          "needsReview": false
+        },
+        {
+          "id": "word-hain",
+          "kind": "word",
+          "hindi": "हैं",
+          "roman": "hain",
+          "pronunciation": "HAI(n)",
+          "pronunciationTip": "Say है through your nose.",
+          "english": "are",
+          "partOfSpeech": "verb",
+          "needsReview": false
+        },
+        {
+          "id": "word-poochh",
+          "kind": "word",
+          "hindi": "पूछ",
+          "roman": "poochh",
+          "pronunciation": "POOCHH",
+          "english": "ask",
+          "partOfSpeech": "verb",
+          "needsReview": false
+        },
+        {
+          "id": "word-poonchh",
+          "kind": "word",
+          "hindi": "पूँछ",
+          "roman": "poonchh",
+          "pronunciation": "POO(n)CHH",
+          "pronunciationTip": "The oo goes through your nose.",
+          "english": "tail",
+          "partOfSpeech": "noun (feminine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-saas",
+          "kind": "word",
+          "hindi": "सास",
+          "roman": "saas",
+          "pronunciation": "SAAS",
+          "english": "mother-in-law",
+          "partOfSpeech": "noun (feminine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-saans",
+          "kind": "word",
+          "hindi": "साँस",
+          "roman": "saans",
+          "pronunciation": "SAA(n)S",
+          "pronunciationTip": "The aa goes through your nose.",
+          "english": "breath",
+          "partOfSpeech": "noun (feminine)",
+          "needsReview": false
+        }
+      ],
+      "practice": [
+        {
+          "a": "word-hai",
+          "b": "word-hain",
+          "question": "Which word is nasal (said through the nose)?",
+          "answer": "b",
+          "explanation": "हैं has the dot on top."
+        },
+        {
+          "a": "word-poonchh",
+          "b": "word-poochh",
+          "question": "Which word means \"tail\"?",
+          "answer": "a",
+          "explanation": "पूँछ (tail) has ँ: the oo is nasal."
+        },
+        {
+          "a": "word-saas",
+          "b": "word-saans",
+          "question": "Which word means \"breath\"?",
+          "answer": "b",
+          "explanation": "साँस (breath) is nasal. सास is mother-in-law."
+        }
+      ]
+    },
+    {
+      "id": "guide-flap",
+      "title": "The flick: ड़ and ढ़",
+      "titleHindi": "ड़ ढ़",
+      "summary": "A dot under ड makes a quick flick of the tongue.",
+      "image": "images/tongue-flap.png",
+      "cards": [
+        {
+          "id": "guide-flap-1",
+          "title": "Curl, then flick",
+          "body": "For ड़, curl your tongue back like ड, then flick it forward and down so it slaps past the roof of your mouth. It sounds a bit like an r and a d at once.",
+          "image": "images/tongue-flap.png"
+        },
+        {
+          "id": "guide-flap-2",
+          "title": "ड or ड़?",
+          "body": "ड (no dot) is a full stop of the tongue: लड्डू (laDDoo).\nड़ (dot) is a quick flick: लड़का (laRkaa).\n\nड़ and ढ़ never start a word."
+        }
+      ],
+      "items": [
+        {
+          "id": "word-sarak",
+          "kind": "word",
+          "hindi": "सड़क",
+          "roman": "saRak",
+          "pronunciation": "SUH-ruk",
+          "pronunciationTip": "ड़ is a quick flick.",
+          "english": "road",
+          "partOfSpeech": "noun (feminine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-baraa",
+          "kind": "word",
+          "hindi": "बड़ा",
+          "roman": "baRaa",
+          "pronunciation": "buh-RAA",
+          "pronunciationTip": "ड़ is a quick flick.",
+          "english": "big",
+          "partOfSpeech": "adjective",
+          "needsReview": false
+        },
+        {
+          "id": "word-laddoo",
+          "kind": "word",
+          "hindi": "लड्डू",
+          "roman": "laDDoo",
+          "pronunciation": "LUD-doo",
+          "pronunciationTip": "A full curled-tongue d, held a little longer.",
+          "english": "laddoo (a round sweet)",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-pet",
+          "kind": "word",
+          "hindi": "पेट",
+          "roman": "peT",
+          "pronunciation": "PAYT",
+          "pronunciationTip": "Curled-tongue T.",
+          "english": "stomach",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        }
+      ],
+      "practice": [
+        {
+          "a": "word-larkaa",
+          "b": "word-laddoo",
+          "question": "Which word has the flick ड़?",
+          "answer": "a",
+          "explanation": "लड़का has ड़ (flick). लड्डू has ड्ड (full stop)."
+        },
+        {
+          "a": "word-pet",
+          "b": "word-per",
+          "question": "Which word has the flick ड़?",
+          "answer": "b",
+          "explanation": "पेड़ (tree) ends with ड़. पेट (stomach) ends with ट."
+        },
+        {
+          "a": "word-baraa",
+          "b": "word-sarak",
+          "question": "Which word means \"big\"?",
+          "answer": "a",
+          "explanation": "बड़ा (baRaa) means big. सड़क (saRak) means road."
+        }
+      ]
+    },
+    {
+      "id": "guide-vowel-length",
+      "title": "Short and long vowels",
+      "titleHindi": "इ / ई",
+      "summary": "दिन or दीन? Holding a vowel longer changes the word.",
+      "cards": [
+        {
+          "id": "guide-length-1",
+          "title": "Short and long",
+          "body": "Several Hindi vowels come in short and long pairs. The long one is held about twice as long, and is often a little \"tenser\".\n\nअ a / आ aa\nइ i / ई ee\nउ u / ऊ oo",
+          "hindi": "इ ई  उ ऊ",
+          "roman": "i ee   u oo"
+        },
+        {
+          "id": "guide-length-2",
+          "title": "Short a is \"uh\"",
+          "body": "Short अ is a quick \"uh\", like the u in \"but\". Long आ is \"aa\", like the a in \"father\". So जल (jal) sounds like \"jull\", and जाल (jaal) like \"jaal\"."
+        }
+      ],
+      "items": [
+        {
+          "id": "word-din",
+          "kind": "word",
+          "hindi": "दिन",
+          "roman": "din",
+          "pronunciation": "DIN",
+          "english": "day",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-deen",
+          "kind": "word",
+          "hindi": "दीन",
+          "roman": "deen",
+          "pronunciation": "DEEN",
+          "english": "poor, humble",
+          "partOfSpeech": "adjective",
+          "needsReview": false
+        },
+        {
+          "id": "word-jal",
+          "kind": "word",
+          "hindi": "जल",
+          "roman": "jal",
+          "pronunciation": "JUL",
+          "english": "water",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-jaal",
+          "kind": "word",
+          "hindi": "जाल",
+          "roman": "jaal",
+          "pronunciation": "JAAL",
+          "english": "net",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-mil",
+          "kind": "word",
+          "hindi": "मिल",
+          "roman": "mil",
+          "pronunciation": "MIL",
+          "english": "mill, factory",
+          "partOfSpeech": "noun (feminine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-meel",
+          "kind": "word",
+          "hindi": "मील",
+          "roman": "meel",
+          "pronunciation": "MEEL",
+          "english": "mile",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-kul",
+          "kind": "word",
+          "hindi": "कुल",
+          "roman": "kul",
+          "pronunciation": "KUL",
+          "english": "total; family",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": false
+        },
+        {
+          "id": "word-kool",
+          "kind": "word",
+          "hindi": "कूल",
+          "roman": "kool",
+          "pronunciation": "KOOL",
+          "english": "bank (of a river)",
+          "partOfSpeech": "noun (masculine)",
+          "needsReview": true
+        }
+      ],
+      "practice": [
+        {
+          "a": "word-din",
+          "b": "word-deen",
+          "question": "Which word has the long ee?",
+          "answer": "b",
+          "explanation": "दीन has ी (long ee). दिन has ि (short i)."
+        },
+        {
+          "a": "word-jaal",
+          "b": "word-jal",
+          "question": "Which word means \"water\"?",
+          "answer": "b",
+          "explanation": "जल (jal, short a) means water. जाल (jaal) means net."
+        },
+        {
+          "a": "word-mil",
+          "b": "word-meel",
+          "question": "Which word means \"mile\"?",
+          "answer": "b",
+          "explanation": "मील has the long ee."
+        },
+        {
+          "a": "word-kool",
+          "b": "word-kul",
+          "question": "Which word has the short u?",
+          "answer": "b",
+          "explanation": "कुल has ु (short u). कूल has ू (long oo)."
+        }
+      ]
+    },
+    {
+      "id": "guide-silent-a",
+      "title": "The silent a",
+      "titleHindi": "कमल",
+      "summary": "Why कमल is \"kamal\", not \"kamala\".",
+      "cards": [
+        {
+          "id": "guide-silent-1",
+          "title": "Every consonant carries a",
+          "body": "On its own, every consonant is said with a short a (\"uh\"): क = ka, म = ma, ल = la."
+        },
+        {
+          "id": "guide-silent-2",
+          "title": "Dropped at the end",
+          "body": "At the end of a word this a is usually not said. So कमल is \"kamal\", not \"kamala\", and राम is \"raam\".",
+          "hindi": "कमल",
+          "roman": "kamal",
+          "pronunciation": "KUH-mul",
+          "english": "lotus"
+        },
+        {
+          "id": "guide-silent-3",
+          "title": "Often dropped in the middle too",
+          "body": "In longer words the a in the middle is often dropped as well: खरगोश is \"khargosh\" (not \"kharagosha\") and लड़का is \"laRkaa\".\n\nThe romanisation in this app always shows how the word is really said, so you can trust it."
+        }
+      ],
+      "items": []
+    }
+  ]
+}

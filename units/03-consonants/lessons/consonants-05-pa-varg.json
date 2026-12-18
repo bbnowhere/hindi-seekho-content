@@ -1,0 +1,381 @@
+{
+  "id": "consonants-05-pa-varg",
+  "title": "प फ ब भ म",
+  "symbol": "प फ",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-pa",
+      "kind": "letter",
+      "hindi": "प",
+      "roman": "pa",
+      "pronunciation": "puh",
+      "pronunciationTip": "Say it with no puff of air: a strip of paper in front of your mouth should stay still.",
+      "english": "consonant 'pa'",
+      "soundsLike": "the 'p' in 'spin'",
+      "outline": "M63.9 30.2 L63.9 71 L57.9 71 L57.9 52.9 L59.3 54.9 Q57.4 56.7 54.5 57.9 Q51.6 59.1 48.1 59.1 Q43.7 59.1 40.6 57.5 Q37.5 55.8 35.9 52.5 Q34.3 49.2 34.3 44.4 L34.3 30.2 L28.4 30.2 L28.4 25 L71.6 25 L71.6 30.2 L63.9 30.2 ZM57.9 30.2 L40.3 30.2 L40.3 44.6 Q40.3 47.8 41.2 49.8 Q42 51.8 43.8 52.8 Q45.5 53.8 48 53.8 Q51.2 53.8 54.2 52 Q57.2 50.2 59.1 47.7 L57.9 51.5 L57.9 30.2 Z",
+      "strokes": [
+        {
+          "path": "M37.3 28.3 L37.3 45.8 L37.8 49.3 L39.8 53.3 L43.3 55.8 L48.8 56.3 L52.3 55.8 L54.8 54.3 L56.8 54.3 L60.8 52.8"
+        },
+        {
+          "path": "M60.8 28.3 L60.8 67.8"
+        },
+        {
+          "path": "M31.3 27.3 L36.3 27.3 L36.8 27.8 L38.3 27.3 L59.8 27.3 L60.3 27.8 L68.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "पतंग",
+        "roman": "patang",
+        "english": "kite"
+      },
+      "image": "images/kite.png"
+    },
+    {
+      "id": "letter-pha",
+      "kind": "letter",
+      "hindi": "फ",
+      "roman": "pha",
+      "pronunciation": "phuh",
+      "pronunciationTip": "Say it with a strong puff of air: hold a strip of paper in front of your mouth and it should move. Many people also say it like 'f', especially in words from English or Persian.",
+      "english": "consonant 'pha'",
+      "soundsLike": "the 'p' in 'pin', with a strong puff of air",
+      "outline": "M55 30.2 L55 47.8 L53.6 45.8 Q55.7 43.6 58.1 42.5 Q60.5 41.5 63.5 41.5 Q68.7 41.5 71.8 44.5 Q74.8 47.6 74.8 53.3 Q74.8 57.2 73.3 60.8 Q71.8 64.3 68.5 68 L63.4 64.7 Q65.8 62.1 67.4 59.3 Q68.9 56.4 68.9 53.3 Q68.9 50 67.4 48.3 Q65.8 46.6 63.2 46.6 Q60.4 46.6 58.3 48.1 Q56.1 49.5 54.5 52 L55 49.3 L55 71 L49 71 L49 53.4 L50.1 55.1 Q48.4 56.9 45.6 58.1 Q42.9 59.2 39.6 59.2 Q35.1 59.2 32.2 57.4 Q29.4 55.6 28.1 52.3 Q26.8 49 26.8 44.4 L26.8 30.2 L20.9 30.2 L20.9 25 L79.1 25 L79.1 30.2 L55 30.2 ZM32.8 30.2 L32.8 44.2 Q32.8 47.9 33.6 50 Q34.4 52.1 36 53 Q37.6 53.9 39.9 53.9 Q42.7 53.9 45.5 52.3 Q48.3 50.7 50.3 48.4 L49 52.4 L49 30.2 L32.8 30.2 Z",
+      "strokes": [
+        {
+          "path": "M29.8 28.3 L30.3 49.8 L31.3 52.3 L34.3 55.3 L36.8 56.3 L42.8 56.3 L46.8 54.3 L50.3 53.8 L51.8 52.8 L51.8 48.3 L52.8 47.3 L56.8 46.3 L60.8 44.3 L66.3 44.3 L67.8 44.8 L70.8 47.8 L71.8 52.3 L70.8 59.3 L67.8 64.3"
+        },
+        {
+          "path": "M51.8 28.3 L51.8 47.3 L52.3 47.8 L51.8 48.3 L51.8 67.8"
+        },
+        {
+          "path": "M23.8 27.3 L28.8 27.3 L29.3 27.8 L30.8 27.3 L51.3 27.3 L51.8 27.8 L52.8 27.3 L76.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "फूल",
+        "roman": "phool",
+        "english": "flower"
+      },
+      "image": "images/flower.png"
+    },
+    {
+      "id": "letter-ba",
+      "kind": "letter",
+      "hindi": "ब",
+      "roman": "ba",
+      "pronunciation": "buh",
+      "pronunciationTip": "A plain b.",
+      "english": "consonant 'ba'",
+      "soundsLike": "the 'b' in 'bat'",
+      "outline": "M71.6 30.2 L64 30.2 L64 71 L58 71 L58 56.4 L59.9 58.3 Q57.4 60.4 54.3 61.5 Q51.1 62.6 46.9 62.6 Q39.9 62.6 35.8 59.1 Q31.8 55.5 31.8 49.7 Q31.8 42.9 36.3 39.6 Q40.8 36.4 47.9 36.4 Q50.1 36.4 52 36.6 Q53.8 36.7 55.4 37.1 L55 42.2 Q53.4 41.8 51.7 41.7 Q50 41.5 48.3 41.5 Q43.4 41.5 40.6 43.5 Q37.8 45.5 37.8 49.7 Q37.8 53.7 40.3 55.6 Q42.9 57.6 47.1 57.6 Q49.7 57.6 51.9 56.8 Q54.2 56 56 54.6 Q57.8 53.2 59 51.8 L58 55 L58 30.2 L28.4 30.2 L28.4 25 L71.6 25 L71.6 30.2 ZM43.5 39.6 L56.3 55.8 L52.8 58.9 L38.9 41.3 L43.5 39.6 Z",
+      "strokes": [
+        {
+          "path": "M52.3 39.3 L50.8 38.8 L43.3 39.3 L42.3 40.8 L38.3 41.8 L36.3 43.8 L35.3 46.3 L34.8 49.3 L35.3 53.3 L38.8 57.8 L42.8 59.8 L51.3 59.8 L53.8 57.3 L59.3 57.3 L60.8 56.3"
+        },
+        {
+          "path": "M43.3 41.8 L44.8 45.3 L52.3 54.3"
+        },
+        {
+          "path": "M60.8 28.3 L60.8 67.8"
+        },
+        {
+          "path": "M31.3 27.3 L60.3 27.3 L60.8 27.8 L68.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "बतख",
+        "roman": "batakh",
+        "english": "duck"
+      },
+      "image": "images/duck.png"
+    },
+    {
+      "id": "letter-bha",
+      "kind": "letter",
+      "hindi": "भ",
+      "roman": "bha",
+      "pronunciation": "bhuh",
+      "pronunciationTip": "Like ब with a breath after it. Say it with a strong puff of air: hold a strip of paper in front of your mouth and it should move.",
+      "english": "consonant 'bha'",
+      "soundsLike": "'b' + a breathy 'h', as in 'clubhouse'",
+      "outline": "M34.9 24.2 Q39.2 24.2 41.7 25.9 Q44.2 27.5 45.3 30.3 Q46.3 33.2 46.3 36.7 L46.3 47.2 L61.2 47.2 L61.2 30.2 L51.5 30.2 L51.5 25 L74.8 25 L74.8 30.2 L67.2 30.2 L67.2 71 L61.2 71 L61.2 52.5 L46.3 52.5 L46.3 55.2 Q46.3 57.7 45.3 58.8 Q44.2 59.8 42.7 59.8 Q41.3 59.8 39.8 58.9 Q38.2 58 36.9 56.5 Q35.5 55.1 34.7 53.5 Q33.9 51.8 33.9 50.4 Q33.9 49.5 34.3 48.8 Q34.8 48.1 35.8 47.7 Q36.7 47.2 38.3 47.2 L40.5 47.2 L40.5 37.5 Q40.5 33.3 39.3 31.2 Q38 29 35.1 29 Q33 29 31.9 30.1 Q30.8 31.2 30.8 32.9 Q30.8 35 32.4 36.1 Q34 37.3 37.2 37.6 L36.6 42.4 Q31.7 42.1 28.4 39.6 Q25.2 37.1 25.2 32.7 Q25.2 28.5 27.9 26.4 Q30.6 24.2 34.9 24.2 Z",
+      "strokes": [
+        {
+          "path": "M34.3 39.3 L30.8 38.3 L28.8 36.3 L28.3 34.3 L28.8 29.3 L32.3 26.8 L38.3 26.8 L41.8 29.8 L42.8 31.8 L43.3 49.3 L43.8 49.8 L63.3 49.8 L63.8 49.3"
+        },
+        {
+          "path": "M63.8 28.3 L63.8 67.8"
+        },
+        {
+          "path": "M54.3 27.3 L63.3 27.3 L63.8 27.8 L72.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "भालू",
+        "roman": "bhaaloo",
+        "english": "bear"
+      },
+      "image": "images/bear.png"
+    },
+    {
+      "id": "letter-ma",
+      "kind": "letter",
+      "hindi": "म",
+      "roman": "ma",
+      "pronunciation": "muh",
+      "pronunciationTip": "A plain m.",
+      "english": "consonant 'ma'",
+      "soundsLike": "the 'm' in 'mother'",
+      "outline": "M65 30.2 L65 71 L59 71 L59 52.5 L42.7 52.5 L42.7 55.2 Q42.7 57.7 41.6 58.8 Q40.5 59.8 39.1 59.8 Q37.7 59.8 36.2 58.9 Q34.6 58 33.3 56.5 Q31.9 55.1 31.1 53.5 Q30.2 51.8 30.2 50.4 Q30.2 49.1 31.2 48.2 Q32.2 47.2 34.8 47.2 L36.7 47.2 L36.7 30.2 L27.4 30.2 L27.4 25 L72.6 25 L72.6 30.2 L65 30.2 ZM59 30.2 L42.7 30.2 L42.7 47.2 L59 47.2 L59 30.2 Z",
+      "strokes": [
+        {
+          "path": "M39.3 28.3 L39.3 49.3 L39.8 49.8 L61.3 49.8 L61.8 49.3"
+        },
+        {
+          "path": "M61.8 28.3 L61.8 67.8"
+        },
+        {
+          "path": "M30.3 27.3 L38.8 27.3 L39.3 27.8 L40.8 27.3 L61.3 27.3 L61.8 27.8 L69.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "मछली",
+        "roman": "machhlee",
+        "english": "fish"
+      },
+      "image": "images/fish.png"
+    },
+    {
+      "id": "word-patang",
+      "kind": "word",
+      "hindi": "पतंग",
+      "roman": "patang",
+      "pronunciation": "puh-TUNG",
+      "pronunciationTip": "प has no puff of air.",
+      "english": "kite",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "पतंग आसमान में है।",
+        "roman": "patang aasmaan mein hai.",
+        "english": "The kite is in the sky."
+      },
+      "image": "images/kite.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-phool",
+      "kind": "word",
+      "hindi": "फूल",
+      "roman": "phool",
+      "pronunciation": "PHOOL",
+      "pronunciationTip": "फ: p with a strong puff of air (many people say \"fool\").",
+      "english": "flower",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "फूल सुंदर है।",
+        "roman": "phool sundar hai.",
+        "english": "The flower is beautiful."
+      },
+      "image": "images/flower.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-batakh",
+      "kind": "word",
+      "hindi": "बतख",
+      "roman": "batakh",
+      "pronunciation": "BUH-tukh",
+      "pronunciationTip": null,
+      "english": "duck",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "बतख पानी में तैरती है।",
+        "roman": "batakh paanee mein tairtee hai.",
+        "english": "The duck swims in the water."
+      },
+      "image": "images/duck.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-bhaaloo",
+      "kind": "word",
+      "hindi": "भालू",
+      "roman": "bhaaloo",
+      "pronunciation": "BHAA-loo",
+      "pronunciationTip": "भ: b with a breath.",
+      "english": "bear",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "भालू जंगल में रहता है।",
+        "roman": "bhaaloo jangal mein rahtaa hai.",
+        "english": "The bear lives in the forest."
+      },
+      "image": "images/bear.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-machhlee",
+      "kind": "word",
+      "hindi": "मछली",
+      "roman": "machhlee",
+      "pronunciation": "MUCHH-lee",
+      "pronunciationTip": null,
+      "english": "fish",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "मछली पानी में रहती है।",
+        "roman": "machhlee paanee mein rahtee hai.",
+        "english": "A fish lives in water."
+      },
+      "image": "images/fish.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-pal",
+      "kind": "word",
+      "hindi": "पल",
+      "roman": "pal",
+      "pronunciation": "PUL",
+      "pronunciationTip": null,
+      "english": "moment",
+      "partOfSpeech": "noun (masculine)",
+      "needsReview": false
+    },
+    {
+      "id": "word-phal",
+      "kind": "word",
+      "hindi": "फल",
+      "roman": "phal",
+      "pronunciation": "PHUL",
+      "pronunciationTip": null,
+      "english": "fruit",
+      "partOfSpeech": "noun (masculine)",
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-lips",
+      "title": "Made with the lips",
+      "body": "The प group is made with both lips, like English p, b and m."
+    },
+    {
+      "id": "note-aspiration-pa",
+      "title": "Breathy or not?",
+      "body": "Hindi has pairs of sounds that differ only by a puff of air. Hold a strip of paper in front of your mouth: for प it stays still, for फ it moves.\n\nThe breathy letters are written with an h in the romanisation.",
+      "image": "images/paper-test.png"
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-05-pa-varg-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-pa",
+        "letter-pha",
+        "letter-ba",
+        "letter-bha",
+        "letter-ma"
+      ]
+    },
+    {
+      "id": "consonants-05-pa-varg-trace",
+      "type": "trace",
+      "title": "Write the letters",
+      "itemIds": [
+        "letter-pa",
+        "letter-pha",
+        "letter-ba",
+        "letter-bha",
+        "letter-ma"
+      ]
+    },
+    {
+      "id": "consonants-05-pa-varg-learn-words",
+      "type": "learn",
+      "title": "Words with these letters",
+      "itemIds": [
+        "word-patang",
+        "word-phool",
+        "word-batakh",
+        "word-bhaaloo",
+        "word-machhlee"
+      ]
+    },
+    {
+      "id": "consonants-05-pa-varg-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-pa",
+        "letter-pha",
+        "letter-ba",
+        "letter-bha",
+        "letter-ma"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 10,
+      "distractorIds": [
+        "letter-dda",
+        "letter-ddha",
+        "letter-nna",
+        "letter-ta",
+        "letter-tha",
+        "letter-da",
+        "letter-dha",
+        "letter-na"
+      ]
+    },
+    {
+      "id": "consonants-05-pa-varg-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-patang",
+        "word-phool",
+        "word-batakh",
+        "word-bhaaloo",
+        "word-machhlee"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 10,
+      "distractorIds": [
+        "word-baan",
+        "word-tarbooz",
+        "word-thailaa",
+        "word-darvaazaa",
+        "word-dhaagaa",
+        "word-naak"
+      ]
+    },
+    {
+      "id": "consonants-05-pa-varg-pairs",
+      "type": "minimalPair",
+      "title": "Hear the difference",
+      "pairs": [
+        {
+          "a": "word-pal",
+          "b": "word-phal",
+          "question": "Which one has the breathy sound?",
+          "answer": "b",
+          "explanation": "फल starts with फ: p with a puff of air."
+        }
+      ]
+    }
+  ]
+}

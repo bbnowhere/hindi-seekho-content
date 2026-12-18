@@ -1,0 +1,308 @@
+{
+  "id": "consonants-08-conjuncts",
+  "title": "क्ष त्र ज्ञ श्र",
+  "symbol": "क्ष",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-ksha",
+      "kind": "letter",
+      "hindi": "क्ष",
+      "roman": "ksha",
+      "pronunciation": "kshuh",
+      "pronunciationTip": "It is क + ष joined together, written as one letter.",
+      "english": "consonant 'ksha'",
+      "soundsLike": "the 'k-sh' in 'bookshelf'",
+      "outline": "M67.5 30.2 L67.5 71 L61.5 71 L61.5 44.3 L62.9 46.8 Q60.6 47.9 57.9 48.5 Q55.3 49.2 51.3 49.2 Q47.9 49.2 44.6 48.4 Q41.3 47.6 38.4 46.1 L36.8 45.3 Q32.4 42.8 30.1 40.1 Q27.7 37.3 27.7 33.5 Q27.7 29.6 30.6 26.9 Q33.6 24.2 39.2 24.2 Q44.2 24.2 47.3 26.6 Q50.4 29 50.4 33.6 Q50.4 36.1 49.5 38 Q48.5 40 46.7 41.5 Q45 43.1 42.5 44.6 L41.2 45.6 Q37.4 47.7 35.2 49.2 Q32.9 50.7 31.9 52.4 Q30.9 54 30.9 56.4 Q30.9 59.8 33.3 61.6 Q35.6 63.4 39.7 63.4 Q41.4 63.4 42.6 63 Q43.8 62.6 45.1 62.1 L48.2 65.2 Q49.4 67.8 50.6 69.9 Q51.9 72 53.6 74.7 L48.2 77.3 Q46.7 74.3 45.4 71.6 Q44.2 68.8 43.5 66.4 L42.9 64.3 Q42.4 63.6 42.1 62.5 Q41.9 61.5 41.9 60.3 Q41.9 58.2 43.2 57.1 Q44.5 55.9 46.6 55.9 Q49.5 55.9 51.1 57.7 Q52.8 59.5 52.8 61.7 Q52.8 63.5 51.3 65 Q49.8 66.5 47.3 67.3 L46.4 67.7 Q45.4 68 43.7 68.3 Q42 68.6 40.2 68.6 Q36.1 68.6 32.6 67.2 Q29.1 65.8 27 63.1 Q24.8 60.4 24.8 56.5 Q24.8 53.6 25.9 51.5 Q27 49.3 29.4 47.4 Q31.8 45.5 35.9 43.3 L36.6 42.8 Q40.8 40.7 42.7 38.5 Q44.7 36.3 44.7 33.8 Q44.7 31.7 43.5 30.4 Q42.2 29 39 29 Q36.5 29 35 30.3 Q33.4 31.6 33.4 33.9 Q33.4 35.8 34.5 37.3 Q35.6 38.8 37.4 40 Q39.2 41.3 41.3 42.3 L43 43 Q45 43.5 46.8 43.8 Q48.5 44.1 50.7 44.1 Q54.1 44.1 57.3 43.1 Q60.4 42.2 62.9 40.4 L61.5 41.8 L61.5 30.2 L55.5 30.2 L55.5 25 L75.2 25 L75.2 30.2 L67.5 30.2 Z",
+      "strokes": [
+        {
+          "path": "M43.3 45.3 L42.3 43.3 L46.8 36.8 L47.3 34.3 L46.8 30.3 L43.8 27.3 L42.3 26.8 L35.8 26.8 L33.8 27.8 L31.3 30.8 L30.8 35.3 L31.8 38.3 L36.3 42.3 L36.8 44.8 L29.3 51.3 L28.3 53.8 L28.3 59.3 L29.3 61.3 L32.3 64.3 L34.8 65.3 L44.3 65.8 L45.3 64.8 L46.8 66.3 L46.8 69.3 L49.3 73.3"
+        },
+        {
+          "path": "M43.3 45.3 L46.3 46.3 L56.3 46.3 L60.8 44.8 L63.3 44.8 L64.3 43.8"
+        },
+        {
+          "path": "M64.3 28.3 L64.3 67.8"
+        },
+        {
+          "path": "M58.3 27.3 L63.8 27.3 L64.3 27.8 L72.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "कक्षा",
+        "roman": "kakshaa",
+        "english": "class, classroom"
+      },
+      "image": "images/school.png"
+    },
+    {
+      "id": "letter-tra",
+      "kind": "letter",
+      "hindi": "त्र",
+      "roman": "tra",
+      "pronunciation": "truh",
+      "pronunciationTip": "It is त + र joined together. Keep the t soft (tongue on the teeth) and tap the r.",
+      "english": "consonant 'tra'",
+      "soundsLike": "a soft 't' straight into a tapped 'r'",
+      "outline": "M63.3 30.2 L63.3 71 L57.3 71 L57.3 30.2 L29.1 30.2 L29.1 25 L70.9 25 L70.9 30.2 L63.3 30.2 ZM36.5 65.9 L33.4 60.6 L56.4 49.2 L59.3 53.5 L36.5 65.9 ZM31.1 40.1 Q33.6 38.8 36.5 38 Q39.3 37.3 42.3 37.3 Q45.6 37.3 48.1 38.4 Q50.7 39.6 53.3 42.3 Q55.8 45.1 59 49.9 L58.4 51.7 L54.4 52.9 Q52.6 50.1 51.1 48.1 Q49.6 46.2 48.3 45.1 Q47 43.9 45.6 43.4 Q44.2 42.9 42.5 42.9 Q40.5 42.9 38.2 43.5 Q35.9 44.2 33.1 45.6 L31.1 40.1 Z",
+      "strokes": [
+        {
+          "path": "M34.3 41.8 L38.3 40.3 L46.8 40.8 L48.3 41.3 L56.8 50.8 L59.3 50.8 L60.3 49.8"
+        },
+        {
+          "path": "M56.8 50.8 L54.3 53.3 L37.3 61.8"
+        },
+        {
+          "path": "M60.3 28.3 L60.3 50.3 L59.8 50.8 L60.3 51.8 L60.3 67.8"
+        },
+        {
+          "path": "M31.8 27.3 L59.3 27.3 L59.8 27.8 L68.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "त्रिशूल",
+        "roman": "trishool",
+        "english": "trident"
+      },
+      "image": "images/trident.png"
+    },
+    {
+      "id": "letter-gya",
+      "kind": "letter",
+      "hindi": "ज्ञ",
+      "roman": "gya",
+      "pronunciation": "gyuh",
+      "pronunciationTip": "It is ज + ञ joined together, but in Hindi it is usually said \"gy\".",
+      "english": "consonant 'gya'",
+      "soundsLike": "the 'g-y' in 'big yard' said quickly",
+      "outline": "M66.6 30.2 L66.6 71 L60.6 71 L60.6 30.2 L25.8 30.2 L25.8 25 L74.2 25 L74.2 30.2 L66.6 30.2 ZM46.6 54.2 Q46.6 51.8 45.2 49.7 Q43.7 47.7 40.5 46.1 Q37.3 44.4 32.2 43.3 L34 38.4 L62.9 38.4 L61.8 43.6 L52.2 43.6 Q49.5 43.6 46.9 43.5 Q44.3 43.3 42.6 43 L42.2 42.2 Q47.4 44.4 50 47.6 Q52.5 50.8 52.5 54.6 Q52.5 59.5 49.1 62.3 Q45.8 65.2 40.2 65.5 Q39.9 65.5 40.1 65.8 Q40.3 66.1 39.2 66.1 Q34.6 66.1 31.6 64.5 Q28.5 62.9 28.5 60 Q28.5 58.4 29.6 57.3 Q30.7 56.3 32.7 56.3 Q35.3 56.3 37.1 58.1 Q38.8 60 40.8 63.7 Q42.5 66 44.7 68.4 Q47 70.7 49.4 72.9 L44.8 76.5 Q42 73.4 39.7 70.3 Q37.5 67.2 35.5 64 L31.5 59.2 Q33.5 60 34.9 60.7 Q36.3 61.3 38 60.9 Q42.5 60.9 44.6 59 Q46.6 57.2 46.6 54.2 Z",
+      "strokes": [
+        {
+          "path": "M34.3 42.3 L36.3 41.3 L40.8 41.8 L42.3 41.3 L43.3 44.8 L46.8 47.8 L48.8 50.8 L49.3 55.8 L47.8 59.8 L44.3 62.3 L40.3 63.3 L36.8 63.3 L33.8 61.3"
+        },
+        {
+          "path": "M39.3 63.3 L41.3 68.8 L45.3 72.8"
+        },
+        {
+          "path": "M42.3 41.3 L43.3 40.8 L62.8 40.8 L63.3 40.3"
+        },
+        {
+          "path": "M63.3 28.3 L63.3 67.8"
+        },
+        {
+          "path": "M28.8 27.3 L62.8 27.3 L63.3 27.8 L71.3 27.3"
+        }
+      ],
+      "needsReview": true,
+      "example": {
+        "hindi": "ज्ञान",
+        "roman": "gyaan",
+        "english": "knowledge"
+      },
+      "image": "images/books.png"
+    },
+    {
+      "id": "letter-shra",
+      "kind": "letter",
+      "hindi": "श्र",
+      "roman": "shra",
+      "pronunciation": "shruh",
+      "pronunciationTip": "It is श + र joined together.",
+      "english": "consonant 'shra'",
+      "soundsLike": "the 'shr' in 'shrub'",
+      "outline": "M62.1 71 L62.1 53.2 L59.4 52.9 Q56.1 52.5 52.8 51.6 Q49.4 50.8 46.4 49.6 Q43.3 48.4 40.8 47.1 L38.2 45.3 Q34 42.9 32.1 40 Q30.2 37.1 30.2 33.9 Q30.2 31.1 31.5 29 Q32.9 26.8 35.6 25.5 Q38.2 24.2 41.9 24.2 Q47.3 24.2 50.4 26.7 Q53.6 29.2 53.6 34 Q53.6 37.4 51.7 40.2 Q49.8 43 45.9 45.3 L43.9 46.6 Q40 48.9 35.6 50.9 Q31.1 53 26.5 55 L24.2 49.9 Q28.2 48.3 32.1 46.7 Q35.9 45.1 39.5 43.3 L41 42.4 Q44.1 40.7 45.8 38.6 Q47.6 36.6 47.6 34.1 Q47.6 31.8 46.2 30.4 Q44.8 29.1 42 29.1 Q39.5 29.1 37.8 30.4 Q36.2 31.8 36.2 34.3 Q36.2 36.7 37.8 38.7 Q39.3 40.6 42.2 42.3 L45.3 44.1 Q47.3 45 50.1 45.8 Q53 46.7 56.1 47.2 Q59.3 47.8 62.1 48 L62.1 30.2 L57.4 30.2 L57.4 25 L75.8 25 L75.8 30.2 L68.1 30.2 L68.1 71 L62.1 71 ZM38.5 68.6 L35.3 63.5 L59.5 49.7 L63.5 53.2 L38.5 68.6 Z",
+      "strokes": [
+        {
+          "path": "M39.3 44.8 L38.3 42.8 L35.3 39.8 L33.3 35.8 L33.3 32.3 L34.3 29.8 L36.8 27.8 L39.3 26.8 L46.8 27.3 L49.8 30.3 L50.3 32.8 L49.8 37.8 L44.3 44.8 L39.8 44.8 L37.3 47.3 L27.8 51.3"
+        },
+        {
+          "path": "M37.8 46.8 L39.8 44.8 L44.3 44.8 L46.8 47.3 L56.8 49.8 L58.3 51.3 L64.3 51.3 L64.8 50.8"
+        },
+        {
+          "path": "M58.3 51.3 L55.3 55.3 L40.3 64.3 L39.3 64.3"
+        },
+        {
+          "path": "M64.8 28.3 L64.8 67.8"
+        },
+        {
+          "path": "M60.3 27.3 L64.8 27.8 L73.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "श्रमिक",
+        "roman": "shramik",
+        "english": "worker, labourer"
+      },
+      "image": "images/worker.png"
+    },
+    {
+      "id": "word-kakshaa",
+      "kind": "word",
+      "hindi": "कक्षा",
+      "roman": "kakshaa",
+      "pronunciation": "KUK-shaa",
+      "pronunciationTip": null,
+      "english": "class, classroom",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "कक्षा में बच्चे हैं।",
+        "roman": "kakshaa mein bachche hain.",
+        "english": "There are children in the class."
+      },
+      "image": "images/school.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-trishool",
+      "kind": "word",
+      "hindi": "त्रिशूल",
+      "roman": "trishool",
+      "pronunciation": "TRI-shool",
+      "pronunciationTip": null,
+      "english": "trident",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "यह त्रिशूल है।",
+        "roman": "yah trishool hai.",
+        "english": "This is a trident."
+      },
+      "image": "images/trident.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-gyaan",
+      "kind": "word",
+      "hindi": "ज्ञान",
+      "roman": "gyaan",
+      "pronunciation": "GYAAN",
+      "pronunciationTip": "ज्ञ is usually said \"gy\" in Hindi.",
+      "english": "knowledge",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "किताबों में ज्ञान है।",
+        "roman": "kitaabon mein gyaan hai.",
+        "english": "There is knowledge in books."
+      },
+      "image": "images/books.png",
+      "needsReview": true
+    },
+    {
+      "id": "word-shramik",
+      "kind": "word",
+      "hindi": "श्रमिक",
+      "roman": "shramik",
+      "pronunciation": "SHRUM-ik",
+      "pronunciationTip": null,
+      "english": "worker, labourer",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "श्रमिक मेहनत करता है।",
+        "roman": "shramik mehnat kartaa hai.",
+        "english": "The worker works hard."
+      },
+      "image": "images/worker.png",
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-joined",
+      "title": "Joined letters",
+      "body": "These four are made of two letters joined together, but schoolbooks list them with the consonants because they are so common:\n\nक्ष = क + ष\nत्र = त + र\nज्ञ = ज + ञ\nश्र = श + र"
+    },
+    {
+      "id": "note-gya",
+      "title": "ज्ञ says \"gy\"",
+      "body": "In Hindi, ज्ञ is usually said \"gy\", as in ज्ञान (gyaan, knowledge)."
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-08-conjuncts-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-ksha",
+        "letter-tra",
+        "letter-gya",
+        "letter-shra"
+      ]
+    },
+    {
+      "id": "consonants-08-conjuncts-trace",
+      "type": "trace",
+      "title": "Write the letters",
+      "itemIds": [
+        "letter-ksha",
+        "letter-tra",
+        "letter-gya",
+        "letter-shra"
+      ]
+    },
+    {
+      "id": "consonants-08-conjuncts-learn-words",
+      "type": "learn",
+      "title": "Words with these letters",
+      "itemIds": [
+        "word-kakshaa",
+        "word-trishool",
+        "word-gyaan",
+        "word-shramik"
+      ]
+    },
+    {
+      "id": "consonants-08-conjuncts-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-ksha",
+        "letter-tra",
+        "letter-gya",
+        "letter-shra"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 8,
+      "distractorIds": [
+        "letter-ya",
+        "letter-ra",
+        "letter-la",
+        "letter-va",
+        "letter-sha",
+        "letter-ssha",
+        "letter-sa",
+        "letter-ha"
+      ]
+    },
+    {
+      "id": "consonants-08-conjuncts-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-kakshaa",
+        "word-trishool",
+        "word-gyaan",
+        "word-shramik"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 8,
+      "distractorIds": [
+        "word-larkaa",
+        "word-varshaa",
+        "word-sher",
+        "word-shatkon",
+        "word-seb",
+        "word-haathee"
+      ]
+    }
+  ]
+}

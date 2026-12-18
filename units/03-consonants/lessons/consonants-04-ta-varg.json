@@ -1,0 +1,425 @@
+{
+  "id": "consonants-04-ta-varg",
+  "title": "त थ द ध न",
+  "symbol": "त थ",
+  "estimatedMinutes": 5,
+  "items": [
+    {
+      "id": "letter-ta",
+      "kind": "letter",
+      "hindi": "त",
+      "roman": "ta",
+      "pronunciation": "tuh",
+      "pronunciationTip": "Touch the tip of your tongue to the back of your top teeth. No puff of air. English 't' is in between त and ट.",
+      "english": "consonant 'ta'",
+      "soundsLike": "a soft 't', as in French or Spanish 'tu'",
+      "outline": "M64 30.2 L64 71 L58 71 L58 46.7 L47.7 46.7 Q43 46.7 40.4 48.4 Q37.7 50 37.7 53.9 Q37.7 57.5 40 60.8 Q42.3 64 46.7 68.3 L42.5 72 Q37.3 67 34.5 62.6 Q31.7 58.1 31.7 53.2 Q31.7 47.2 35.8 44.3 Q39.9 41.5 46.7 41.5 L58 41.5 L58 30.2 L28.4 30.2 L28.4 25 L71.6 25 L71.6 30.2 L64 30.2 Z",
+      "strokes": [
+        {
+          "path": "M60.8 43.3 L60.3 43.8 L45.8 43.8 L41.3 44.8 L37.3 46.8 L34.8 51.3 L34.8 56.3 L37.3 62.3 L41.8 67.8"
+        },
+        {
+          "path": "M60.8 28.3 L60.8 67.8"
+        },
+        {
+          "path": "M31.3 27.3 L60.3 27.3 L60.8 27.8 L68.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "तरबूज़",
+        "roman": "tarbooz",
+        "english": "watermelon"
+      },
+      "image": "images/watermelon.png"
+    },
+    {
+      "id": "letter-tha",
+      "kind": "letter",
+      "hindi": "थ",
+      "roman": "tha",
+      "pronunciation": "thuh",
+      "pronunciationTip": "Touch the tip of your tongue to the back of your top teeth. Then add a puff of air. The h means breath, not the English 'th' sound.",
+      "english": "consonant 'tha'",
+      "soundsLike": "त with a puff of air (never the 'th' in 'think')",
+      "outline": "M58.4 55.5 L59.7 57.6 Q57.7 59.5 54.4 60.8 Q51.1 62.1 46.8 62.1 Q42.1 62.1 38.5 60.5 Q34.8 58.9 32.2 55.4 Q29.5 52 28 46.7 Q34.2 45.8 37.6 44.2 Q41.1 42.7 42.5 40.5 Q43.8 38.3 43.8 35.6 Q43.8 32.5 42.4 30.8 Q40.9 29 38.3 29 Q36.3 29 35.1 30.1 Q33.9 31.2 33.9 33 Q33.9 34.7 35.2 35.9 Q36.5 37.1 38.7 37.9 L36.2 42.1 Q31.9 40.7 30 38.3 Q28.1 35.9 28.1 32.9 Q28.1 29 30.7 26.6 Q33.3 24.2 38.2 24.2 Q43.7 24.2 46.8 27.4 Q49.8 30.5 49.8 35.8 Q49.8 41.6 45.9 45.5 Q41.9 49.3 33.7 51.1 L35 48.5 Q36.9 53 39.6 54.9 Q42.3 56.9 46.4 56.9 Q49.2 56.9 51.7 56 Q54.2 55.1 56.2 53.5 Q58.3 51.8 59.7 49.8 L58.4 53.8 L58.4 30.2 L52.8 30.2 L52.8 25 L72 25 L72 30.2 L64.4 30.2 L64.4 71 L58.4 71 L58.4 55.5 Z",
+      "strokes": [
+        {
+          "path": "M35.3 38.8 L32.3 36.8 L31.3 34.3 L31.3 31.3 L32.3 28.8 L35.3 26.8 L41.3 26.8 L43.3 27.8 L45.8 30.8 L46.8 34.8 L45.3 41.8 L42.3 44.8 L37.8 47.3 L34.3 48.3 L33.3 49.8 L34.3 53.3 L38.3 57.3 L42.8 59.3 L49.8 59.3 L61.3 55.3"
+        },
+        {
+          "path": "M61.3 28.3 L61.3 67.8"
+        },
+        {
+          "path": "M55.8 27.3 L60.8 27.8 L69.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "थैला",
+        "roman": "thailaa",
+        "english": "bag"
+      },
+      "image": "images/bag.png"
+    },
+    {
+      "id": "letter-da",
+      "kind": "letter",
+      "hindi": "द",
+      "roman": "da",
+      "pronunciation": "duh",
+      "pronunciationTip": "Touch the tip of your tongue to the back of your top teeth.",
+      "english": "consonant 'da'",
+      "soundsLike": "a soft 'd', close to the 'th' in 'this'",
+      "outline": "M60.6 75.7 Q59 72.6 57.8 69.5 Q56.6 66.3 55.9 63.8 L54.9 61.2 Q54.4 59.9 54.2 58.8 Q54 57.7 54 56.6 Q54 54.4 55.3 53.2 Q56.6 51.9 59 51.9 Q61.7 51.9 63.5 53.7 Q65.3 55.5 65.3 57.8 Q65.3 59.8 64.1 61.3 Q62.8 62.9 60.5 63.9 L59.2 64.2 Q57.4 64.8 55.8 65.1 Q54.2 65.5 51.7 65.5 Q48.4 65.5 45.2 64.6 Q42 63.8 39.5 62 Q36.9 60.3 35.4 57.5 Q33.9 54.6 33.9 50.7 Q33.9 43.9 38.5 40.6 Q43.2 37.3 52.1 37.3 L57.4 37.3 L56.2 39.9 L56.2 30.2 L30 30.2 L30 25 L70 25 L70 30.2 L62.2 30.2 L62.2 42.5 L53 42.5 Q46.5 42.5 43.2 44.5 Q39.9 46.6 39.9 50.9 Q39.9 55.3 43.1 57.7 Q46.3 60 51.6 60 Q52.8 60 54.4 59.8 Q55.9 59.6 57.5 58.9 L60.8 62.7 Q61.9 65.2 63.1 67.7 Q64.4 70.1 66.2 73.2 L60.6 75.7 Z",
+      "strokes": [
+        {
+          "path": "M58.8 28.3 L58.8 39.3 L58.3 39.8 L49.3 39.8 L41.8 41.8 L38.3 45.3 L37.3 47.3 L36.8 51.3 L38.3 56.8 L43.8 61.3 L51.3 62.8 L56.8 62.3 L57.8 61.3 L58.8 62.3 L59.3 66.8 L61.8 71.8"
+        },
+        {
+          "path": "M32.8 27.3 L58.3 27.3 L58.8 27.8 L67.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "दरवाज़ा",
+        "roman": "darvaazaa",
+        "english": "door"
+      },
+      "image": "images/door.png"
+    },
+    {
+      "id": "letter-dha",
+      "kind": "letter",
+      "hindi": "ध",
+      "roman": "dha",
+      "pronunciation": "dhuh",
+      "pronunciationTip": "Touch the tip of your tongue to the back of your top teeth. Then add a breath.",
+      "english": "consonant 'dha'",
+      "soundsLike": "द with a breath after it, as in 'mad house'",
+      "outline": "M71.4 30.2 L63.8 30.2 L63.8 71 L57.8 71 L57.8 57.3 L59.1 59.2 Q57.4 61 54.3 62.2 Q51.1 63.5 46.8 63.5 Q42.3 63.5 39 62 Q35.8 60.6 33.9 58.1 Q32.1 55.6 32.1 52.3 Q32.1 49.9 33.3 47.7 Q34.4 45.4 37.2 44 Q37.3 43.8 37.6 43.7 Q37.8 43.6 38.1 43.5 Q39.8 42.5 41.7 42.2 Q43.6 41.9 45.7 41.9 Q46.7 41.9 47.8 42 Q48.9 42.1 49.7 42.3 L49.1 47.5 Q48.3 47.3 47.6 47.3 Q46.9 47.2 45.8 47.2 Q43.3 47.2 41.6 47.8 Q39.8 48.4 38.9 49.6 Q38 50.8 38 52.6 Q38 55.4 40.5 56.8 Q42.9 58.3 46.7 58.3 Q50.6 58.3 53.8 56.5 Q57 54.6 58.8 51.8 L57.8 55.6 L57.8 30.2 L53.2 30.2 L53.2 25 L71.4 25 L71.4 30.2 ZM37.6 46.5 Q35.1 45.3 33 43.6 Q30.9 41.8 29.8 39.5 Q28.6 37.2 28.6 34.3 Q28.6 29.6 31.5 26.9 Q34.5 24.2 39.6 24.2 Q42.9 24.2 45.1 25.3 Q47.2 26.5 48.2 28.3 Q49.2 30.2 49.2 32.4 Q49.2 34.4 48.4 36.1 Q47.7 37.8 46 39.3 L41.5 36.7 Q42.6 35.6 43 34.6 Q43.5 33.6 43.5 32.5 Q43.5 30.8 42.5 29.9 Q41.5 29 39.6 29 Q37.2 29 35.8 30.5 Q34.3 32.1 34.3 34.7 Q34.3 37.6 36.1 39.6 Q37.8 41.5 40.9 43 L37.6 46.5 Z",
+      "strokes": [
+        {
+          "path": "M43.3 36.3 L45.3 35.8 L46.3 32.3 L45.8 29.8 L43.8 27.3 L36.3 26.8 L33.8 28.3 L32.3 30.3 L31.8 31.8 L32.3 38.8 L37.8 45.3 L35.3 50.8 L35.3 54.3 L36.3 56.8 L39.3 59.3 L41.8 60.3 L46.3 60.8 L52.3 60.3 L55.3 58.3 L57.3 58.3 L60.8 56.8"
+        },
+        {
+          "path": "M37.8 45.3 L46.3 44.3"
+        },
+        {
+          "path": "M60.8 28.3 L60.8 67.8"
+        },
+        {
+          "path": "M55.8 27.3 L60.3 27.8 L68.8 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "धागा",
+        "roman": "dhaagaa",
+        "english": "thread"
+      },
+      "image": "images/thread.png"
+    },
+    {
+      "id": "letter-na",
+      "kind": "letter",
+      "hindi": "न",
+      "roman": "na",
+      "pronunciation": "nuh",
+      "pronunciationTip": "A plain n, with the tongue touching the back of the top teeth.",
+      "english": "consonant 'na'",
+      "soundsLike": "the 'n' in 'net'",
+      "outline": "M28.9 25 L71.1 25 L71.1 30.2 L63.4 30.2 L63.4 71 L57.4 71 L57.4 48.9 L44 48.9 L44 52.9 Q44 55 43 56.1 Q42 57.1 40.3 57.1 Q38.9 57.1 37.4 56.2 Q35.9 55.3 34.6 53.8 Q33.3 52.4 32.5 50.7 Q31.7 49 31.7 47.5 Q31.7 45.8 32.7 44.7 Q33.7 43.7 36.2 43.7 L57.4 43.7 L57.4 30.2 L28.9 30.2 L28.9 25 Z",
+      "strokes": [
+        {
+          "path": "M40.8 46.8 L41.8 46.3 L59.8 46.3 L60.3 45.8"
+        },
+        {
+          "path": "M60.3 28.3 L60.3 67.8"
+        },
+        {
+          "path": "M31.8 27.3 L59.3 27.3 L59.8 27.8 L68.3 27.3"
+        }
+      ],
+      "needsReview": false,
+      "example": {
+        "hindi": "नाक",
+        "roman": "naak",
+        "english": "nose"
+      },
+      "image": "images/nose.png"
+    },
+    {
+      "id": "word-tarbooz",
+      "kind": "word",
+      "hindi": "तरबूज़",
+      "roman": "tarbooz",
+      "pronunciation": "TUR-booz",
+      "pronunciationTip": "त: soft t, tongue on the teeth.",
+      "english": "watermelon",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "तरबूज़ मीठा है।",
+        "roman": "tarbooz meeThaa hai.",
+        "english": "The watermelon is sweet."
+      },
+      "image": "images/watermelon.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-thailaa",
+      "kind": "word",
+      "hindi": "थैला",
+      "roman": "thailaa",
+      "pronunciation": "THAE-laa",
+      "pronunciationTip": "थ is a soft t with a puff of air, not the \"th\" in \"think\".",
+      "english": "bag",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "थैले में सब्ज़ी है।",
+        "roman": "thaile mein sabzee hai.",
+        "english": "There are vegetables in the bag."
+      },
+      "image": "images/bag.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-darvaazaa",
+      "kind": "word",
+      "hindi": "दरवाज़ा",
+      "roman": "darvaazaa",
+      "pronunciation": "dur-VAA-zaa",
+      "pronunciationTip": "द: soft d, tongue on the teeth.",
+      "english": "door",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "दरवाज़ा खोलो।",
+        "roman": "darvaazaa kholo.",
+        "english": "Open the door."
+      },
+      "image": "images/door.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-dhaagaa",
+      "kind": "word",
+      "hindi": "धागा",
+      "roman": "dhaagaa",
+      "pronunciation": "DHAA-gaa",
+      "pronunciationTip": "ध: soft d with a breath.",
+      "english": "thread",
+      "partOfSpeech": "noun (masculine)",
+      "example": {
+        "hindi": "सुई में धागा डालो।",
+        "roman": "suee mein dhaagaa Daalo.",
+        "english": "Put the thread in the needle."
+      },
+      "image": "images/thread.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-naak",
+      "kind": "word",
+      "hindi": "नाक",
+      "roman": "naak",
+      "pronunciation": "NAAK",
+      "pronunciationTip": null,
+      "english": "nose",
+      "partOfSpeech": "noun (feminine)",
+      "example": {
+        "hindi": "यह मेरी नाक है।",
+        "roman": "yah meree naak hai.",
+        "english": "This is my nose."
+      },
+      "image": "images/nose.png",
+      "needsReview": false
+    },
+    {
+      "id": "word-daan",
+      "kind": "word",
+      "hindi": "दान",
+      "roman": "daan",
+      "pronunciation": "DAAN",
+      "pronunciationTip": null,
+      "english": "donation, gift",
+      "partOfSpeech": "noun (masculine)",
+      "needsReview": false
+    },
+    {
+      "id": "word-dhaan",
+      "kind": "word",
+      "hindi": "धान",
+      "roman": "dhaan",
+      "pronunciation": "DHAAN",
+      "pronunciationTip": null,
+      "english": "paddy (the rice plant)",
+      "partOfSpeech": "noun (masculine)",
+      "needsReview": false
+    },
+    {
+      "id": "word-daal",
+      "kind": "word",
+      "hindi": "दाल",
+      "roman": "daal",
+      "pronunciation": "DAAL",
+      "pronunciationTip": null,
+      "english": "dal, lentils",
+      "partOfSpeech": "noun (feminine)",
+      "needsReview": false
+    },
+    {
+      "id": "word-naataa",
+      "kind": "word",
+      "hindi": "नाता",
+      "roman": "naataa",
+      "pronunciation": "NAA-taa",
+      "pronunciationTip": null,
+      "english": "relationship, bond",
+      "partOfSpeech": "noun (masculine)",
+      "needsReview": false
+    },
+    {
+      "id": "word-naataa-short",
+      "kind": "word",
+      "hindi": "नाटा",
+      "roman": "naaTaa",
+      "pronunciation": "NAA-taa",
+      "pronunciationTip": null,
+      "english": "short (in height)",
+      "partOfSpeech": "adjective",
+      "needsReview": false
+    }
+  ],
+  "pronunciationNotes": [
+    {
+      "id": "note-dental",
+      "title": "Tongue on your teeth",
+      "body": "This group is said with the tip of the tongue touching the back of your top teeth. It sounds softer than English t and d. Compare it with the curled-tongue ट group.",
+      "image": "images/tongue-teeth.png"
+    },
+    {
+      "id": "note-th-not-think",
+      "title": "'th' is not 'think'",
+      "body": "In the romanisation, th and dh mean a t or d with a puff of air. They are never the 'th' of 'think' or 'this'."
+    }
+  ],
+  "activities": [
+    {
+      "id": "consonants-04-ta-varg-learn-letters",
+      "type": "learn",
+      "title": "Meet the letters",
+      "itemIds": [
+        "letter-ta",
+        "letter-tha",
+        "letter-da",
+        "letter-dha",
+        "letter-na"
+      ]
+    },
+    {
+      "id": "consonants-04-ta-varg-trace",
+      "type": "trace",
+      "title": "Write the letters",
+      "itemIds": [
+        "letter-ta",
+        "letter-tha",
+        "letter-da",
+        "letter-dha",
+        "letter-na"
+      ]
+    },
+    {
+      "id": "consonants-04-ta-varg-learn-words",
+      "type": "learn",
+      "title": "Words with these letters",
+      "itemIds": [
+        "word-tarbooz",
+        "word-thailaa",
+        "word-darvaazaa",
+        "word-dhaagaa",
+        "word-naak"
+      ]
+    },
+    {
+      "id": "consonants-04-ta-varg-pick-letters",
+      "type": "readPick",
+      "title": "Practice: letters",
+      "itemIds": [
+        "letter-ta",
+        "letter-tha",
+        "letter-da",
+        "letter-dha",
+        "letter-na"
+      ],
+      "modes": [
+        "roman-to-hindi",
+        "hindi-to-roman",
+        "sound-to-hindi"
+      ],
+      "questionCount": 10,
+      "distractorIds": [
+        "letter-ja",
+        "letter-jha",
+        "letter-nya",
+        "letter-tta",
+        "letter-ttha",
+        "letter-dda",
+        "letter-ddha",
+        "letter-nna"
+      ]
+    },
+    {
+      "id": "consonants-04-ta-varg-pick-words",
+      "type": "readPick",
+      "title": "Practice: words",
+      "itemIds": [
+        "word-tarbooz",
+        "word-thailaa",
+        "word-darvaazaa",
+        "word-dhaagaa",
+        "word-naak"
+      ],
+      "modes": [
+        "english-to-hindi",
+        "hindi-to-english"
+      ],
+      "questionCount": 10,
+      "distractorIds": [
+        "word-jhaaroo",
+        "word-tamaatar",
+        "word-thandaa",
+        "word-daliyaa",
+        "word-dhol",
+        "word-baan"
+      ]
+    },
+    {
+      "id": "consonants-04-ta-varg-pairs",
+      "type": "minimalPair",
+      "title": "Hear the difference",
+      "pairs": [
+        {
+          "a": "word-daan",
+          "b": "word-dhaan",
+          "question": "Which one has the breathy sound?",
+          "answer": "b",
+          "explanation": "धान starts with ध: soft d with a breath."
+        },
+        {
+          "a": "word-daal",
+          "b": "word-daal-branch",
+          "question": "Which one is said with a curled tongue?",
+          "answer": "b",
+          "explanation": "डाल starts with ड (curled tongue). दाल starts with द (tongue on the teeth)."
+        },
+        {
+          "a": "word-naataa",
+          "b": "word-naataa-short",
+          "question": "Which one has a curled-tongue t?",
+          "answer": "b",
+          "explanation": "नाटा has ट (curled tongue). नाता has त (tongue on the teeth)."
+        }
+      ]
+    }
+  ]
+}

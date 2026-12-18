@@ -7,11 +7,14 @@
     "validate": "tsx scripts/validate-content.ts",
     "check": "tsx scripts/build-manifest.ts && tsx scripts/validate-content.ts",
     "release": "tsx scripts/release.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "shapes": "tsx scripts/shapes.ts"
   },
   "license": "UNLICENSED",
   "devDependencies": {
+    "@expo-google-fonts/noto-sans-devanagari": "^0.4.2",
     "@types/node": "^26.6.12",
+    "harfbuzzjs": "^1.6.4",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },

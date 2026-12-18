@@ -28,4 +28,7 @@ Most pictures in `images/` come from **Fluent Emoji** by Microsoft
 Drawn for Hindi Seekho in the same style (no emoji exists for these):
 `pomegranate.png`, `tamarind.png`, `sugarcane.png`, `mortar.png`.
 
+Pronunciation diagrams drawn for Hindi Seekho:
+`paper-test.png`, `tongue-teeth.png`, `tongue-curl.png`, `tongue-flap.png`.
+
 When you add a picture, add a line here saying where it came from.

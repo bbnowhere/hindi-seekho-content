@@ -5,15 +5,28 @@
  *   - invalid JSON, missing required fields, wrong types
  *   - duplicate ids (units, lessons, items, activities, cards)
  *   - activities pointing at item ids that don't exist
+ *   - trace activities using letters without an outline and strokes
+ *   - outline / stroke paths that are not valid
+ *   - Pronunciation Guide problems (guide/pronunciation.json)
  *   - image files that don't exist
  *   - manifest.json checksums or file list out of date
  * WARNINGS are printed but don't stop anything (e.g. letters without stroke data yet).
  * At the end it lists every item marked "needsReview": true.
  */
 import fs from 'node:fs';
-import type { Activity, ContentItem, InfoCard, Lesson, Manifest, Unit } from '../schema/types';
+import type {
+  Activity,
+  ContentItem,
+  InfoCard,
+  Lesson,
+  Manifest,
+  MinimalPair,
+  PronunciationGuide,
+  Unit,
+} from '../schema/types';
 import { SCHEMA_VERSION } from '../schema/types';
-import { abs, listFiles, sha256 } from './lib';
+import { contentFiles } from './build-manifest';
+import { abs, sha256 } from './lib';
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -27,6 +40,10 @@ const LATIN_ONLY = /^[A-Za-z0-9 .,'?!()\-–:;/"]*$/;
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const VERSION = /^\d+\.\d+\.\d+$/;
 const ITEM_KINDS = ['letter', 'matra', 'word', 'phrase'];
+/** Outline: an SVG path in the 100 x 100 box (only M, L, Q, C, Z commands, as shapes.ts writes them). */
+const OUTLINE = /^(\s*[MLQCZ](\s*-?\d+(\.\d+)?)*)+\s*$/;
+/** Stroke: "M x y" then any number of "L x y"; a single "M x y" is a dot. */
+const STROKE = /^M ?-?\d+(\.\d+)? -?\d+(\.\d+)?( L ?-?\d+(\.\d+)? -?\d+(\.\d+)?)*$/;
 const MODES = ['roman-to-hindi', 'hindi-to-roman', 'english-to-hindi', 'hindi-to-english', 'sound-to-hindi'];
 
 /** Reads and parses a JSON file, reporting problems instead of crashing. */
@@ -83,6 +100,17 @@ function checkItem(where: string, item: ContentItem) {
     if (!isStr(item.soundsLike)) err(w, 'letters need "soundsLike"');
     if (!Array.isArray(item.strokes) || item.strokes.length === 0) lettersWithoutStrokes.push(item.hindi);
   }
+  if (item.outline !== undefined && (!isStr(item.outline) || !OUTLINE.test(item.outline)))
+    err(w, '"outline" is not a valid path; regenerate it with "npm run shapes"');
+  if (item.strokes !== undefined) {
+    if (!Array.isArray(item.strokes)) err(w, '"strokes" must be a list');
+    else
+      item.strokes.forEach((st, i) => {
+        if (!st || !isStr(st.path) || !STROKE.test(st.path)) return err(w, `stroke ${i + 1} must look like "M10 20 L30 40"`);
+        const nums = st.path.match(/-?\d+(\.\d+)?/g)!.map(Number);
+        if (nums.some((n) => n < 0 || n > 100)) err(w, `stroke ${i + 1} goes outside the 0..100 box`);
+      });
+  }
   if (item.example) {
     requireStrings(`${w} > example`, item.example as unknown as Record<string, unknown>, ['hindi', 'roman', 'english']);
     if (isStr(item.example.roman) && !LATIN_ONLY.test(item.example.roman))
@@ -110,6 +138,7 @@ function checkTile(where: string, x: { symbol?: unknown; image?: unknown }) {
 const manifest = loadJson<Manifest>('manifest.json');
 const allItems = new Map<string, ContentItem>();
 const activityRefs: { where: string; activity: Activity }[] = [];
+const pairRefs: { where: string; pairs: MinimalPair[] }[] = [];
 const referencedFiles = new Set<string>();
 
 if (manifest) {
@@ -159,8 +188,11 @@ if (manifest) {
         if (activity.type === 'info') {
           if (!Array.isArray(activity.cards) || activity.cards.length === 0) err(`${where} > ${activity.id}`, 'no cards');
           for (const card of activity.cards ?? []) checkCard(where, card);
-        } else if (activity.type === 'learn' || activity.type === 'readPick') {
+        } else if (activity.type === 'learn' || activity.type === 'readPick' || activity.type === 'trace') {
           activityRefs.push({ where: `${where} > ${activity.id}`, activity });
+        } else if (activity.type === 'minimalPair') {
+          if (!Array.isArray(activity.pairs) || activity.pairs.length === 0) err(`${where} > ${activity.id}`, 'no pairs');
+          else pairRefs.push({ where: `${where} > ${activity.id}`, pairs: activity.pairs });
         } else {
           err(`${where} > ${(activity as Activity).id}`, `unknown activity type "${(activity as { type: string }).type}"`);
         }
@@ -170,8 +202,45 @@ if (manifest) {
 
   // Item references are checked after loading everything, so a review lesson
   // can use items taught in earlier lessons.
+  // The Pronunciation Guide: topics with cards, their own words, and practice pairs.
+  if (manifest.guide !== undefined) {
+    const gp = manifest.guide;
+    referencedFiles.add(gp);
+    const guide = loadJson<PronunciationGuide>(gp);
+    if (guide) {
+      claimId(gp, guide.id);
+      requireStrings(gp, guide as unknown as Record<string, unknown>, ['title', 'intro']);
+      if (!Array.isArray(guide.topics) || guide.topics.length === 0) err(gp, 'no topics');
+      for (const topic of guide.topics ?? []) {
+        const tw = `${gp} > ${topic.id}`;
+        claimId(gp, topic.id);
+        requireStrings(tw, topic as unknown as Record<string, unknown>, ['title', 'summary']);
+        checkImage(tw, topic.image);
+        if (!Array.isArray(topic.cards) || topic.cards.length === 0) err(tw, 'topic has no cards');
+        for (const card of topic.cards ?? []) checkCard(tw, card);
+        if (!Array.isArray(topic.items)) err(tw, '"items" must be a list (it can be empty)');
+        for (const item of topic.items ?? []) {
+          checkItem(tw, item);
+          if (isStr(item.id)) allItems.set(item.id, item);
+        }
+        if (topic.practice !== undefined) pairRefs.push({ where: `${tw} > practice`, pairs: topic.practice });
+      }
+    }
+  }
+
+  // Minimal pairs may use words from any lesson or guide topic.
+  for (const { where, pairs } of pairRefs) {
+    pairs.forEach((p, i) => {
+      const pw = `${where} > pair ${i + 1}`;
+      requireStrings(pw, p as unknown as Record<string, unknown>, ['a', 'b', 'question']);
+      if (p.answer !== 'a' && p.answer !== 'b') err(pw, '"answer" must be "a" or "b"');
+      for (const id of [p.a, p.b]) if (isStr(id) && !allItems.has(id)) err(pw, `item "${id}" does not exist`);
+      if (p.a === p.b) err(pw, 'a and b are the same item');
+    });
+  }
+
   for (const { where, activity } of activityRefs) {
-    if (activity.type === 'info') continue;
+    if (activity.type === 'info' || activity.type === 'minimalPair') continue;
     if (!Array.isArray(activity.itemIds) || activity.itemIds.length === 0) err(where, 'no itemIds');
     const ids = [...(activity.itemIds ?? []), ...(activity.type === 'readPick' ? activity.distractorIds ?? [] : [])];
     for (const id of ids) if (!allItems.has(id)) err(where, `item "${id}" does not exist`);
@@ -184,16 +253,24 @@ if (manifest) {
         for (const i of items) if (!i.soundsLike) err(where, `mode "sound-to-hindi" needs "soundsLike" on ${i.id}`);
       }
     }
+    if (activity.type === 'trace') {
+      for (const id of activity.itemIds ?? []) {
+        const i = allItems.get(id);
+        if (!i) continue;
+        if (i.kind !== 'letter') err(where, `trace can only use letters (${id} is a ${i.kind})`);
+        if (!i.outline || !i.strokes?.length) err(where, `${id} needs "outline" and "strokes" to be traced`);
+      }
+    }
   }
 
   // Manifest file list and checksums must match the files on disk.
-  const onDisk = [...listFiles('units'), ...listFiles('images')];
+  const onDisk = contentFiles();
   const listed = new Map((manifest.files ?? []).map((f) => [f.path, f]));
   for (const p of onDisk) {
     const entry = listed.get(p);
     if (!entry) err('manifest.json', `${p} is not listed; run "npm run build-manifest"`);
     else if (entry.sha256 !== sha256(p)) err('manifest.json', `checksum for ${p} is out of date; run "npm run build-manifest"`);
-    if (p.startsWith('units/') && !referencedFiles.has(p)) warn(p, 'not used by any unit (orphan file)');
+    if ((p.startsWith('units/') || p.startsWith('guide/')) && !referencedFiles.has(p)) warn(p, 'not used by any unit or the guide (orphan file)');
   }
   for (const p of listed.keys()) if (!onDisk.includes(p)) err('manifest.json', `${p} is listed but does not exist`);
 }
